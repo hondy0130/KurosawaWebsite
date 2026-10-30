@@ -7,7 +7,7 @@ import '../globals.css';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import LenisProvider from '../components/LenisProvider';
-import {
+import { toJsonLd,
   getOrganizationJsonLd,
   getWebSiteJsonLd,
   getHCMOfficeJsonLd,
@@ -193,25 +193,25 @@ export default async function LocaleLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(getOrganizationJsonLd(t('orgDescription'))),
+            __html: toJsonLd(getOrganizationJsonLd(t('orgDescription'))),
           }}
         />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(getWebSiteJsonLd(locale)),
+            __html: toJsonLd(getWebSiteJsonLd(locale)),
           }}
         />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(getHCMOfficeJsonLd()),
+            __html: toJsonLd(getHCMOfficeJsonLd()),
           }}
         />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(getHanoiOfficeJsonLd()),
+            __html: toJsonLd(getHanoiOfficeJsonLd()),
           }}
         />
       </head>

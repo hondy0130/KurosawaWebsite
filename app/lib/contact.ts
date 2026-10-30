@@ -37,6 +37,17 @@ export const CONTACT_MESSAGES = {
 
 // ─── バリデーション ───
 
+/** 各項目の最大文字数 */
+const MAX_LENGTH: Record<string, number> = {
+  name: 100,
+  company: 200,
+  email: 254,
+  phone: 30,
+  service: 50,
+  message: 5000,
+  locale: 5,
+};
+
 /** メールアドレスの形式チェック正規表現 */
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -56,6 +67,15 @@ export function validateContactForm(
   data: ContactFormData
 ): ContactValidationResult {
   const errors: string[] = [];
+
+  // 入力値の長さ・型の上限（大量データや想定外の型の送り付けを防ぐ）
+  for (const [field, max] of Object.entries(MAX_LENGTH)) {
+    const value = (data as Record<string, unknown>)[field];
+    if (value != null && (typeof value !== 'string' || value.length > max)) {
+      errors.push(`入力内容が長すぎるか、形式が正しくありません（${field}）`);
+    }
+  }
+  if (errors.length > 0) return { isValid: false, errors };
 
   if (!data.name?.trim()) errors.push('お名前は必須です');
   if (!data.company?.trim()) errors.push('会社名は必須です');

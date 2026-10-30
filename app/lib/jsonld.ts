@@ -223,3 +223,11 @@ export function getArticleJsonLd(article: {
       : {}),
   };
 }
+
+/**
+ * JSON-LD を <script> に埋め込むための文字列化
+ * CMS 由来のタイトル等に "</script>" が含まれても script タグを抜け出せないよう、< をエスケープする
+ */
+export function toJsonLd(data: unknown): string {
+  return JSON.stringify(data).replace(/</g, '\u003c');
+}

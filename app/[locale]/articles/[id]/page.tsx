@@ -5,7 +5,7 @@ import { fetchNiltoArticleById, fetchNiltoArticles, type NiltoArticle } from '..
 import Image from 'next/image';
 import ReadingProgress from './ReadingProgress';
 import ShareButtons from './ShareButtons';
-import { getArticleJsonLd, getBreadcrumbJsonLd } from '../../../lib/jsonld';
+import { toJsonLd, getArticleJsonLd, getBreadcrumbJsonLd } from '../../../lib/jsonld';
 import { localizedUrl, SITE_NAME } from '../../../lib/seo';
 import { Link } from '@/i18n/navigation';
 import { routing, DATE_LOCALES, OG_LOCALES, type Locale } from '@/i18n/routing';
@@ -104,7 +104,7 @@ export default async function ArticleDetailPage({ params }: Props) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(
+          __html: toJsonLd(
             getArticleJsonLd({
               id: article._id,
               title,
@@ -121,7 +121,7 @@ export default async function ArticleDetailPage({ params }: Props) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(
+          __html: toJsonLd(
             getBreadcrumbJsonLd([
               { name: t('home'), url: localizedUrl(locale as Locale) },
               { name: ta('heading'), url: localizedUrl(locale as Locale, '/articles') },

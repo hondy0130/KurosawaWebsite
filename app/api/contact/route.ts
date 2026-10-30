@@ -69,7 +69,9 @@ function classifyResendError(errorMessage: string, fromEmail: string): string {
     msg.includes('not verified') ||
     msg.includes('unverified')
   ) {
-    return `送信元ドメインが認証されていません。現在の送信元: ${fromEmail}。Vercelの環境変数RESEND_FROM_EMAILを削除するか、Resendでドメインを認証してください。`;
+    // 設定の詳細（送信元アドレス・環境変数名）は訪問者に返さず、サーバーログにのみ残す
+    console.error(`❌ 送信元ドメイン未認証: ${fromEmail}（RESEND_FROM_EMAIL を確認）`);
+    return 'メール送信に失敗しました。時間をおいて再度お試しください。';
   }
   if (msg.includes('rate limit') || msg.includes('quota')) {
     return '送信制限に達しました。しばらくしてから再度お試しください。';
@@ -170,7 +172,7 @@ export async function POST(request: NextRequest) {
     console.log('Sending email:', {
       from: fromEmail,
       to: recipientEmails,
-      replyTo: body.email,
+      // 送信者のメールアドレス（個人情報）はログに残さない
       recipientCount: recipientEmails.length,
     });
 
