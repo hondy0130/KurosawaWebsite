@@ -67,7 +67,6 @@ export default async function SitemapPage({ params }: Props) {
     {
       title: t('other'),
       links: [
-        { href: '/privacy', label: tf('privacy') },
         { href: '/sitemap', label: tf('sitemap') },
       ],
     },

@@ -66,7 +66,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: 'monthly',
       priority: 0.5,
     }),
-    ...['/privacy', '/sitemap'].flatMap((path) =>
+    ...['/sitemap'].flatMap((path) =>
       localizedEntries(path, {
         lastModified: STATIC_DATES.legal,
         changeFrequency: 'yearly',

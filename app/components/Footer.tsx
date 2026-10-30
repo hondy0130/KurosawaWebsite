@@ -159,12 +159,6 @@ export default async function Footer() {
             </div>
             <div className="flex gap-8 text-xs">
               <Link
-                href="/privacy"
-                className="text-gray-500 hover:text-white transition-colors font-light tracking-wide"
-              >
-                {t('privacy')}
-              </Link>
-              <Link
                 href="/sitemap"
                 className="text-gray-500 hover:text-white transition-colors font-light tracking-wide"
               >
