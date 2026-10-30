@@ -1,4 +1,6 @@
-'use server';
+// サーバー専用モジュール（APIキーを扱うため、クライアントから読み込むとビルドエラーにする）
+// ※ 'use server' にすると各関数が外部から呼び出せる Server Action として公開されるため使用しない
+import 'server-only';
 
 import { getNiltoApiKey } from './env';
 
