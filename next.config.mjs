@@ -11,17 +11,37 @@ const nextConfig = {
     typescript: {
       ignoreBuildErrors: true,
     },
+    // レスポンスヘッダーに「X-Powered-By: Next.js」を出さない
+    poweredByHeader: false,
     images: {
+      // NILTO の画像配信ドメインのみ許可（**.nilto.com のような広い指定はしない）
       remotePatterns: [
+        {
+          protocol: 'https',
+          hostname: 'cms-assets.nilto.com',
+        },
         {
           protocol: 'https',
           hostname: 'media.nilto.com',
         },
-        {
-          protocol: 'https',
-          hostname: '**.nilto.com',
-        },
       ],
+    },
+    // 基本的なセキュリティヘッダー（CSP は表示確認を伴うため別途導入）
+    async headers() {
+      return [
+        {
+          source: '/:path*',
+          headers: [
+            { key: 'X-Content-Type-Options', value: 'nosniff' },
+            { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+            { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+            {
+              key: 'Permissions-Policy',
+              value: 'camera=(), microphone=(), geolocation=(), payment=(), usb=()',
+            },
+          ],
+        },
+      ];
     },
     async redirects() {
       return [
