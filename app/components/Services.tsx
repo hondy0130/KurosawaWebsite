@@ -2,7 +2,7 @@
 
 import { useState, useRef, useEffect, useCallback } from 'react';
 import { useTranslations } from 'next-intl';
-import PhraseText from '@/app/components/PhraseText';
+import PhraseText, { withWordBreaks } from '@/app/components/PhraseText';
 import { Link } from '@/i18n/navigation';
 
 type ServiceKey = 'establishment' | 'ma' | 'accounting' | 'legalLabor' | 'license' | 'other';
@@ -158,7 +158,7 @@ export default function Services() {
         </h2>
 
         {/* サービス一覧ナビゲーション */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 gap-6 sm:gap-8 max-w-5xl mx-auto">
+        <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 sm:gap-8 max-w-5xl mx-auto">
           {services.map((service, index) => {
             // 各サービスに適したアイコンを定義
             const getServiceIcon = () => {
@@ -209,7 +209,7 @@ export default function Services() {
               <Link
                 key={index}
                 href={service.href}
-                className="group flex flex-col items-center p-7 sm:p-9 md:p-10 rounded-2xl bg-white border border-[#deead5] shadow-md hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 min-h-[160px] sm:min-h-[190px] md:min-h-[210px]"
+                className="group flex flex-col items-center px-3 py-7 sm:p-9 md:p-10 rounded-2xl bg-white border border-[#deead5] shadow-md hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 min-h-[160px] sm:min-h-[190px] md:min-h-[210px]"
               >
                 {/* アイコン */}
                 <div className="w-18 h-18 sm:w-20 sm:h-20 md:w-24 md:h-24 rounded-full bg-gradient-to-br from-[#84ab52] to-[#6d9143] flex items-center justify-center text-white mb-4 sm:mb-5 group-hover:scale-110 transition-transform duration-300">
@@ -218,8 +218,8 @@ export default function Services() {
                 <span className="text-xs sm:text-sm md:text-base text-[#84ab52] tracking-[0.3em] font-medium mb-1 sm:mb-2 uppercase">
                   {String(index + 1).padStart(2, '0')}
                 </span>
-                <span className="text-sm sm:text-base md:text-lg text-gray-800 group-hover:text-[#84ab52] transition-colors text-center font-medium leading-snug">
-                  {service.title}
+                <span className="text-sm sm:text-base md:text-lg text-gray-800 group-hover:text-[#84ab52] transition-colors text-center text-balance font-medium leading-snug">
+                  <PhraseText>{withWordBreaks(service.title)}</PhraseText>
                 </span>
               </Link>
             );

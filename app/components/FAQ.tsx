@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { useTranslations } from 'next-intl';
+import PhraseText from '@/app/components/PhraseText';
 
 type FAQItem = { question: string; answer: string };
 
@@ -40,7 +41,7 @@ export default function FAQ() {
                 className="w-full px-4 sm:px-5 md:px-6 py-4 sm:py-5 text-left flex items-center justify-between hover:bg-gray-50 transition-colors"
               >
                 <span className="text-sm sm:text-base md:text-lg font-medium text-gray-900 pr-6 sm:pr-8">
-                  {faq.question}
+                  <PhraseText>{faq.question}</PhraseText>
                 </span>
                 <svg
                   className={`w-5 h-5 text-[#84ab52] transition-transform flex-shrink-0 ${

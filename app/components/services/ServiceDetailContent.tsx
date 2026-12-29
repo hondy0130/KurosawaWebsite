@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import PhraseText from '@/app/components/PhraseText';
 
 // サービス詳細ページの本文（サイドバー目次＋概要・流れ・サポート・参考予算・FAQ）
 // 文言はサーバー側（app/[locale]/services/[slug]/page.tsx）で翻訳を解決して props で受け取る
@@ -187,7 +188,7 @@ export default function ServiceDetailContent({
             {flow && (
               <div id="flow" className="scroll-mt-32">
                 <h2 className={sectionTitleClass}>{flow.title}</h2>
-                <p className="text-gray-600 mb-8">{flow.intro}</p>
+                <p className="text-gray-600 mb-8"><PhraseText>{flow.intro}</PhraseText></p>
 
                 <div className="space-y-6">
                   {flow.steps.map((step, index) => (
@@ -206,12 +207,12 @@ export default function ServiceDetailContent({
                         {/* コンテンツ */}
                         <div className="flex-1 bg-gray-50 rounded-xl p-6">
                           <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-2 mb-3">
-                            <h3 className="text-lg font-medium text-gray-800">{step.title}</h3>
+                            <h3 className="text-lg font-medium text-gray-800"><PhraseText>{step.title}</PhraseText></h3>
                             <span className="inline-flex self-start md:self-auto items-center px-3 py-1 bg-[#84ab52]/10 text-[#84ab52] text-sm rounded-full whitespace-nowrap">
                               {step.duration}
                             </span>
                           </div>
-                          <p className="text-gray-600 mb-4">{step.description}</p>
+                          <p className="text-gray-600 mb-4"><PhraseText>{step.description}</PhraseText></p>
                           <ul className="grid sm:grid-cols-2 gap-2">
                             {step.details.map((detail, i) => (
                               <li key={i} className="flex items-center gap-2 text-sm text-gray-600">
@@ -243,7 +244,7 @@ export default function ServiceDetailContent({
             {/* サポート内容 */}
             <div id="support" className="scroll-mt-32">
               <h2 className={sectionTitleClass}>{labels.support}</h2>
-              {support.intro && <p className="text-gray-600 mb-8">{support.intro}</p>}
+              {support.intro && <p className="text-gray-600 mb-8"><PhraseText>{support.intro}</PhraseText></p>}
 
               <div className="grid md:grid-cols-2 gap-6">
                 {support.items.map((item, index) => (
@@ -264,8 +265,8 @@ export default function ServiceDetailContent({
                         ))}
                       </svg>
                     </div>
-                    <h3 className="text-lg font-medium text-gray-800 mb-2">{item.title}</h3>
-                    <p className="text-sm text-gray-600 mb-4">{item.description}</p>
+                    <h3 className="text-lg font-medium text-gray-800 mb-2"><PhraseText>{item.title}</PhraseText></h3>
+                    <p className="text-sm text-gray-600 mb-4"><PhraseText>{item.description}</PhraseText></p>
                     <ul className="space-y-2">
                       {item.features.map((feature, i) => (
                         <li key={i} className="flex items-center gap-2 text-sm text-gray-600">
@@ -282,18 +283,18 @@ export default function ServiceDetailContent({
             {/* 参考予算 */}
             <div id="budget" className="scroll-mt-32">
               <h2 className={sectionTitleClass}>{labels.budget}</h2>
-              <p className="text-gray-600 mb-8">{budget.intro}</p>
+              <p className="text-gray-600 mb-8"><PhraseText>{budget.intro}</PhraseText></p>
 
               <div className="space-y-6">
                 {budget.plans.map((plan, index) => (
                   <div key={index} className="bg-gray-50 rounded-xl p-6">
                     <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-4">
-                      <h3 className="text-lg font-medium text-gray-800">{plan.title}</h3>
+                      <h3 className="text-lg font-medium text-gray-800"><PhraseText>{plan.title}</PhraseText></h3>
                       <span className="inline-flex self-start md:self-auto items-center px-4 py-2 bg-[#84ab52] text-white text-sm font-medium rounded-lg">
                         {plan.price}
                       </span>
                     </div>
-                    <p className="text-sm text-gray-600 mb-3">{plan.description}</p>
+                    <p className="text-sm text-gray-600 mb-3"><PhraseText>{plan.description}</PhraseText></p>
                     <ul className="grid sm:grid-cols-2 gap-2">
                       {plan.items.map((item, i) => (
                         <li key={i} className="flex items-center gap-2 text-sm text-gray-600">
@@ -306,7 +307,7 @@ export default function ServiceDetailContent({
                 ))}
               </div>
 
-              <p className="text-sm text-gray-500 mt-6">{budget.note}</p>
+              <p className="text-sm text-gray-500 mt-6"><PhraseText>{budget.note}</PhraseText></p>
             </div>
 
             {/* よくある質問 */}
@@ -324,7 +325,7 @@ export default function ServiceDetailContent({
                         <span className="text-[#84ab52] font-medium flex-shrink-0">
                           Q.{index + 1}
                         </span>
-                        <span className="text-gray-800">{item.question}</span>
+                        <span className="text-gray-800"><PhraseText>{item.question}</PhraseText></span>
                       </span>
                       <svg
                         className={`w-5 h-5 text-gray-400 flex-shrink-0 transition-transform duration-300 ${

@@ -1,4 +1,5 @@
 import { getTranslations } from 'next-intl/server';
+import PhraseText from '@/app/components/PhraseText';
 
 export default async function Hero() {
   const t = await getTranslations('Hero');
@@ -36,11 +37,11 @@ export default async function Hero() {
 
             {/* サブコピー */}
             <div className="max-w-3xl mx-auto animate-fade-in-delay-2 text-center">
-              <p className="text-xs sm:text-sm md:text-base lg:text-lg xl:text-xl text-white/85 font-light tracking-wide leading-relaxed px-4">
-                {t('lead1')}
+              <p className="text-xs sm:text-sm md:text-base lg:text-lg xl:text-xl text-white/85 font-light tracking-wide leading-relaxed text-balance px-4">
+                <PhraseText>{t('lead1')}</PhraseText>
               </p>
-              <p className="text-xs sm:text-sm md:text-base lg:text-lg xl:text-xl text-white/85 font-light tracking-wide leading-relaxed mt-1.5 sm:mt-2 px-4">
-                {t('lead2')}
+              <p className="text-xs sm:text-sm md:text-base lg:text-lg xl:text-xl text-white/85 font-light tracking-wide leading-relaxed text-balance mt-1.5 sm:mt-2 px-4">
+                <PhraseText>{t('lead2')}</PhraseText>
               </p>
             </div>
 
