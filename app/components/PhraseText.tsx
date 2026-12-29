@@ -14,12 +14,17 @@ export function splitPhrases(text: string): string[] {
     .split('\n');
 }
 
+// ベトナム語は1つの単語が空白で分かれるため、途中で改行されると読みにくい語をつなぐ
+const VI_COMPOUNDS =
+  /lao động|pháp lý|pháp luật|doanh nghiệp|Việt Nam|Nhật Bản|kinh doanh|đầu tư|giấy phép|chứng nhận|kế toán|kiểm toán|báo cáo|hợp đồng|thủ tục|chiến lược|thị trường|dịch vụ|tư vấn|hỗ trợ|chuyên gia|chuyên sâu|chuyên ngành|hoạt động|vận hành|hiệu quả|giải pháp|giải quyết|tranh chấp|rủi ro|quy định|nội quy|đội ngũ|đăng ký|triển khai|thành lập|công ty/gi;
+
 /**
- * 日本語の文章を、単語の途中ではなく文節の切れ目で改行させる。
- * 日本語以外の言語では、そのまま表示する。
+ * 単語の途中で改行されないようにする。
+ * 日本語は文節の切れ目で改行し、ベトナム語は主な熟語をつなげる。他の言語はそのまま表示する。
  */
 export default function PhraseText({ children }: { children: string }) {
   const locale = useLocale();
+  if (locale === 'vi') return children.replace(VI_COMPOUNDS, (w) => w.replace(' ', '\u00a0'));
   if (locale !== 'ja') return children;
   return (
     <span className="[line-break:strict] [overflow-wrap:anywhere] [word-break:keep-all]">

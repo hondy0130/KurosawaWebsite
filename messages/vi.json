@@ -71,12 +71,12 @@
   "HomeServices": {
     "heading": "Giới thiệu dịch vụ",
     "titleLines": {
-      "establishment": ["Hỗ trợ trọn gói trong việc", "thành lập công ty con,", "văn phòng đại diện, chi nhánh"],
-      "ma": ["Hỗ trợ toàn diện", "M&A xuyên biên giới", "từ hoạch định chiến lược tới PMI"],
-      "accounting": ["Tuân thủ chính xác", "Kế toán & thuế theo", "Chuẩn mực Việt Nam"],
-      "legalLabor": ["Đội ngũ chuyên gia", "Hỗ trợ toàn diện", "Thủ tục pháp lý - lao động tại Việt Nam"],
-      "license": ["Hỗ trợ doanh nghiệp hoàn tất", "các thủ tục cấp phép cần thiết", "một cách nhanh chóng và hiệu quả"],
-      "other": ["Hệ thống hỗ trợ", "linh hoạt đáp ứng", "mọi nhu cầu đa dạng"]
+      "establishment": ["Hỗ trợ trọn\u00a0gói trong việc", "thành\u00a0lập công\u00a0ty\u00a0con,", "văn\u00a0phòng đại\u00a0diện, chi\u00a0nhánh"],
+      "ma": ["Hỗ\u00a0trợ toàn\u00a0diện", "M&A xuyên\u00a0biên\u00a0giới", "từ hoạch\u00a0định chiến\u00a0lược tới\u00a0PMI"],
+      "accounting": ["Tuân\u00a0thủ chính\u00a0xác", "Kế\u00a0toán & thuế theo", "Chuẩn\u00a0mực Việt\u00a0Nam"],
+      "legalLabor": ["Đội\u00a0ngũ chuyên\u00a0gia", "hỗ\u00a0trợ toàn\u00a0diện thủ\u00a0tục", "pháp\u00a0lý\u00a0-\u00a0lao\u00a0động tại\u00a0Việt\u00a0Nam"],
+      "license": ["Hỗ\u00a0trợ doanh\u00a0nghiệp hoàn\u00a0tất", "các thủ\u00a0tục cấp\u00a0phép cần\u00a0thiết", "một\u00a0cách nhanh\u00a0chóng và\u00a0hiệu\u00a0quả"],
+      "other": ["Hệ\u00a0thống hỗ\u00a0trợ", "linh\u00a0hoạt đáp\u00a0ứng", "mọi nhu\u00a0cầu đa\u00a0dạng"]
     },
     "viewMore": "Xem thêm",
     "showAll": "Xem tất cả dịch vụ",
