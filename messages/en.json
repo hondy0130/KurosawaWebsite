@@ -101,7 +101,7 @@
     "empty": "No articles yet.",
     "viewAll": "View all articles",
     "untitled": "Untitled",
-    "notice": "Articles are currently available in Japanese only."
+    "notice": "Articles are published in Japanese or Vietnamese."
   },
   "Contact": {
     "heading": "Contact Us",
@@ -313,7 +313,7 @@
     "readingTimeShort": "{minutes} min",
     "backToList": "Back to articles",
     "related": "Related Articles",
-    "languageNotice": "This article is available in Japanese only."
+    "languageNotice": "This article is available only in its original language (Japanese or Vietnamese)."
   },
   "Careers": {
     "metaTitle": "Careers",

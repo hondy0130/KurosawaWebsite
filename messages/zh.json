@@ -101,7 +101,7 @@
     "empty": "暂无相关文章。",
     "viewAll": "查看全部文章",
     "untitled": "无标题",
-    "notice": "目前文章仅提供日文版。"
+    "notice": "文章以日文或越南文发布。"
   },
   "Contact": {
     "heading": "联系我们",
@@ -313,7 +313,7 @@
     "readingTimeShort": "约{minutes}分钟",
     "backToList": "返回文章列表",
     "related": "相关文章",
-    "languageNotice": "本文目前仅提供日文版。"
+    "languageNotice": "本文仅提供原文版本（日文或越南文）。"
   },
   "Careers": {
     "metaTitle": "招聘",

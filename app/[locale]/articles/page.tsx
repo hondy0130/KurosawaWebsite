@@ -77,7 +77,7 @@ export default async function ArticlesPage({ params, searchParams }: Props) {
             <h1 className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-light text-gray-600 tracking-wide">
               {ta('heading')}
             </h1>
-            {/* 記事本文は日本語のみのため、他言語では注記を表示 */}
+            {/* 記事は日本語かベトナム語で掲載しているため、注記を表示 */}
             {ta('notice') && (
               <p className="mt-3 text-xs sm:text-sm text-gray-400">{ta('notice')}</p>
             )}

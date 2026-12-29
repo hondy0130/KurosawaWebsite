@@ -94,6 +94,8 @@ export default async function ArticleDetailPage({ params }: Props) {
     day: 'numeric',
   });
   const readingTime = calcReadingTime(article.body ?? '');
+  // NILTO では日本語記事とベトナム語記事を別々に登録しているため、題名の文字で見分ける
+  const isVietnamese = /[ăđơưạ-ỹ]/i.test(title.normalize('NFC')) && !/[ぁ-んァ-ヶ]/.test(title);
   const isUpdated = article._published_at !== article._updated_at;
 
   return (
@@ -155,8 +157,8 @@ export default async function ArticleDetailPage({ params }: Props) {
               </ol>
             </nav>
 
-            {/* 記事本文は日本語のみのため、他言語では注記を表示 */}
-            {t('languageNotice') && (
+            {/* 閲覧言語と記事の言語が違う場合に注記を表示（ベトナム語版でのベトナム語記事には出さない） */}
+            {t('languageNotice') && !(locale === 'vi' && isVietnamese) && (
               <p className="mb-4 inline-block text-xs text-gray-500 bg-white border border-gray-200 rounded px-3 py-1.5">
                 {t('languageNotice')}
               </p>
