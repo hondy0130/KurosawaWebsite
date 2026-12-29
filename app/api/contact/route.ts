@@ -103,7 +103,12 @@ function parseRecipientEmails(raw: string): string[] {
 
 export async function POST(request: NextRequest) {
   try {
-    const body = (await request.json()) as ContactFormData & {
+    // JSON として読めない・オブジェクトでない送信は、500 ではなく 400 で断る
+    const parsed: unknown = await request.json().catch(() => null);
+    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {
+      return errorResponse('送信内容の形式が正しくありません', 400);
+    }
+    const body = parsed as ContactFormData & {
       _honeypot?: string;
       _formLoadTime?: number;
       locale?: string;
