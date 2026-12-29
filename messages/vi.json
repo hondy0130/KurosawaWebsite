@@ -87,12 +87,12 @@
   "Achievement": {
     "stats": [
       { "value": "40", "suffix": "", "label": "Nhân viên" },
-      { "value": "10", "suffix": "", "label": "Nhân viên hỗ trợ tiếng Nhật" },
+      { "value": "11", "suffix": "", "label": "Nhân viên hỗ trợ tiếng Nhật" },
       { "value": "350", "suffix": "+", "label": "Khách hàng đã hỗ trợ" },
       { "value": "100", "suffix": "+", "label": "Khách hàng mỗi năm (trong đó hơn 75 khách hàng tư vấn thường xuyên)" },
       { "value": "70", "suffix": "%", "label": "Khách hàng Nhật Bản (Trung Quốc/Hoa kiều 20%, Hàn Quốc & Âu Mỹ 10%)" },
       { "value": "6", "suffix": "", "label": "Kiểm toán viên / Kế toán viên công chứng (trong đó 2 người Nhật Bản)" },
-      { "value": "2", "suffix": "", "label": "Luật sư" },
+      { "value": "3", "suffix": "", "label": "Luật sư" },
       { "value": "7", "suffix": "%", "label": "Tăng trưởng bình quân hằng năm của hợp đồng dịch vụ (5 năm qua)" }
     ]
   },

@@ -87,12 +87,12 @@
   "Achievement": {
     "stats": [
       { "value": "40", "suffix": "", "label": "Staff members" },
-      { "value": "10", "suffix": "", "label": "Japanese speakers" },
+      { "value": "11", "suffix": "", "label": "Japanese speakers" },
       { "value": "350", "suffix": "+", "label": "Clients served" },
       { "value": "100", "suffix": "+", "label": "Clients per year (incl. 75+ ongoing retainer clients)" },
       { "value": "70", "suffix": "%", "label": "Japanese clients (Chinese 20%, Korean & Western 10%)" },
       { "value": "6", "suffix": "", "label": "Certified public accountants (incl. 2 Japanese CPAs)" },
-      { "value": "2", "suffix": "", "label": "Lawyers" },
+      { "value": "3", "suffix": "", "label": "Lawyers" },
       { "value": "7", "suffix": "%", "label": "Avg. annual net growth in retainer contracts (past 5 years)" }
     ]
   },

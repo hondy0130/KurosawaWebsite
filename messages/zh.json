@@ -87,12 +87,12 @@
   "Achievement": {
     "stats": [
       { "value": "40", "suffix": "名", "label": "员工人数" },
-      { "value": "10", "suffix": "名", "label": "日语支持人员" },
+      { "value": "11", "suffix": "名", "label": "日语支持人员" },
       { "value": "350+", "suffix": "家", "label": "合作客户" },
       { "value": "100+", "suffix": "家", "label": "年度合作客户（其中长期客户75家以上）" },
       { "value": "70", "suffix": "%", "label": "日资企业（中资20%、韩资及欧美10%）" },
       { "value": "6", "suffix": "名", "label": "注册会计师（其中日本注册会计师2名）" },
-      { "value": "2", "suffix": "名", "label": "律师" },
+      { "value": "3", "suffix": "名", "label": "律师" },
       { "value": "7", "suffix": "%", "label": "近5年服务合同年均增长率" }
     ]
   },

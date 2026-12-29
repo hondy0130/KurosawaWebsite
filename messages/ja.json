@@ -88,12 +88,12 @@
   "Achievement": {
     "stats": [
       { "value": "40", "suffix": "名", "label": "スタッフ人数" },
-      { "value": "10", "suffix": "名", "label": "日本語話者" },
+      { "value": "11", "suffix": "名", "label": "日本語話者" },
       { "value": "350", "suffix": "社超", "label": "取引実績" },
       { "value": "100", "suffix": "社超", "label": "年間ベース顧客数（うち継続顧問先75社超）" },
       { "value": "70", "suffix": "％", "label": "日系企業取引（中華系20％、韓国＆欧米系10％）" },
       { "value": "6", "suffix": "名", "label": "公認会計士数（うち日本人会計士2名）" },
-      { "value": "2", "suffix": "名", "label": "弁護士数" },
+      { "value": "3", "suffix": "名", "label": "弁護士数" },
       { "value": "7", "suffix": "％", "label": "過去5年平均 年間顧問契約純増率" }
     ]
   },
