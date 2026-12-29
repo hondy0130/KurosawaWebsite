@@ -34,7 +34,7 @@
     "ma": "Từ tìm kiếm và lựa chọn đối tượng đầu tư, thẩm định (Due Diligence), định giá đến hỗ trợ thực hiện giao dịch và hoạch định kế hoạch hậu sáp nhập (PMI), chúng tôi cung cấp dịch vụ tư vấn toàn diện trong các thương vụ mua bán và sáp nhập. Với sự am hiểu về môi trường kinh doanh quốc tế và thực tiễn thị trường Việt Nam, đội ngũ chuyên gia hỗ trợ doanh nghiệp đưa ra quyết định phù hợp và triển khai giao dịch hiệu quả.",
     "accounting": "Từ công tác ghi sổ kế toán, lập báo cáo tài chính định kỳ, kê khai thuế, quyết toán thuế đến hỗ trợ kiểm toán và lập báo cáo hợp nhất phục vụ công ty mẹ tại nước ngoài, chúng tôi cung cấp giải pháp kế toán đồng bộ, kết nối giữa các chuẩn mực và thông lệ kế toán Việt Nam và quốc tế.",
     "legalLabor": "Từ rà soát hợp đồng, tư vấn tuân thủ pháp luật lao động, xây dựng nội quy lao động đến giải quyết tranh chấp lao động, chúng tôi cung cấp các giải pháp tư vấn chuyên sâu, giúp doanh nghiệp kiểm soát rủi ro pháp lý và đảm bảo hoạt động vận hành ổn định, hiệu quả.",
-    "license": "Từ Giấy chứng nhận đăng ký đầu tư, Giấy chứng nhận đăng ký doanh nghiệp đến các loại giấy phép chuyên ngành và giấy phép lao động, chúng tôi cung cấp dịch vụ tư vấn và hỗ trợ thực hiện các thủ tục pháp lý phức tạp, giúp quý doanh nghiệp thuận lợi triển khai hoạt động kinh doanh tại Việt Nam.",
+    "license": "Từ Giấy chứng nhận đăng ký đầu tư, Giấy chứng nhận đăng ký doanh nghiệp đến các loại giấy phép chuyên ngành, chúng tôi cung cấp dịch vụ tư vấn và hỗ trợ thực hiện các thủ tục pháp lý phức tạp, giúp quý doanh nghiệp thuận lợi triển khai hoạt động kinh doanh tại Việt Nam.",
     "other": "Biên dịch – phiên dịch, tư vấn bất động sản, điều tra tín dụng, dịch vụ thư ký và nhiều hơn nữa. Chúng tôi đáp ứng đa dạng nhu cầu liên quan đến hoạt động kinh doanh tại Việt Nam."
   },
   "Header": {
@@ -331,7 +331,7 @@
       "ma": ["Tìm kiếm doanh nghiệp mục tiêu", "Thẩm định (Due diligence)", "Định giá", "Hoạch định và triển khai kế hoạch hậu sáp nhập (PMI)"],
       "accounting": ["Dịch vụ kế toán hàng tháng", "Quyết toán tháng, năm", "Kê khai thuế, hỗ trợ thanh tra thuế", "Lập báo cáo hợp nhất với công ty mẹ nước ngoài"],
       "legalLabor": ["Soạn thảo, rà soát hợp đồng", "Soạn thảo nội quy lao động và các quy định nội bộ", "Dịch vụ tư vấn pháp luật lao động", "Hỗ trợ xử lý tranh chấp lao động"],
-      "license": ["Giấy chứng nhận đăng ký đầu tư (IRC)", "Giấy chứng nhận đăng ký doanh nghiệp (ERC)", "Tư vấn và hỗ trợ xin cấp giấy phép chuyên ngành", "Hỗ trợ xin cấp giấy phép lao động"],
+      "license": ["Giấy chứng nhận đăng ký đầu tư (IRC)", "Giấy chứng nhận đăng ký doanh nghiệp (ERC)", "Tư vấn và hỗ trợ xin cấp giấy phép chuyên ngành"],
       "other": ["Biên dịch, phiên dịch", "Tư vấn bất động sản", "Điều tra tín dụng, điều tra doanh nghiệp", "Dịch vụ thư ký"]
     }
   },
@@ -379,10 +379,10 @@
             "details": ["Xin giấy phép chuyên ngành", "Xin giấy phép xuất nhập khẩu", "Xin giấy phép môi trường", "Các giấy phép cần thiết khác"]
           },
           {
-            "title": "Lựa chọn văn phòng, giấy phép lao động",
-            "description": "Lựa chọn, thuê văn phòng và xin giấy phép lao động",
+            "title": "Lựa chọn văn phòng",
+            "description": "Từ lựa chọn đến ký hợp đồng thuê văn phòng",
             "duration": "Dự kiến: 1–2 tháng",
-            "details": ["Lựa chọn và ký hợp đồng thuê văn phòng", "Xin giấy phép lao động"]
+            "details": ["Lựa chọn và ký hợp đồng thuê văn phòng"]
           },
           {
             "title": "Khởi động hoạt động kinh doanh và hỗ trợ vận hành",
@@ -408,7 +408,7 @@
           {
             "title": "Cấp phép",
             "description": "Chúng tôi hỗ trợ doanh nghiệp thực hiện các thủ tục xin cấp giấy phép chuyên ngành",
-            "features": ["Xin cấp các loại giấy phép chuyên ngành", "Xin giấy phép lao động", "Giấy phép xuất nhập khẩu", "Giấy phép môi trường, an toàn"]
+            "features": ["Xin cấp các loại giấy phép chuyên ngành", "Giấy phép xuất nhập khẩu", "Giấy phép môi trường, an toàn"]
           },
           {
             "title": "Quản lý lao động",
@@ -472,8 +472,7 @@
         "list": [
           "Các kế toán viên công chứng Nhật Bản (Japanese CPAs) có chuyên môn sâu về thẩm định kế toán, thuế và hậu sáp nhập (PMI), được tích lũy thông qua kinh nghiệm làm việc tại các công ty thuộc nhóm Big4 ở Nhật Bản và Thành phố Hồ Chí Minh.",
           "Đội ngũ luật sư Việt Nam có mạng lưới quan hệ rộng với các doanh nghiệp trong nước có nhu cầu tìm kiếm nhà đầu tư nước ngoài.",
-          "Chuyên viên tư vấn có kinh nghiệm hoàn tất nhiều thương vụ M&A tại công ty môi giới M&A niêm yết",
-          "Quản lý có hơn 5 năm kinh nghiệm phiên dịch thương mại Việt – Nhật"
+          "Chuyên viên tư vấn có kinh nghiệm hoàn tất nhiều thương vụ M&A tại công ty môi giới M&A niêm yết"
         ],
         "closing": "Đội ngũ chuyên gia đa lĩnh vực của chúng tôi phối hợp chặt chẽ, cung cấp dịch vụ hỗ trợ toàn diện xuyên suốt quá trình mua bán và sáp nhập tại Việt Nam."
       },
@@ -806,7 +805,7 @@
       "ctaTopic": "Xin cấp phép",
       "overview": {
         "paragraphs": [
-          "Kurosawa Consulting Vietnam cung cấp dịch vụ hỗ trợ toàn diện trong việc xin cấp các giấy phép và văn bản chấp thuận cần thiết để thành lập và vận hành doanh nghiệp tại Việt Nam, từ Giấy chứng nhận đăng ký đầu tư (IRC), Giấy chứng nhận đăng ký doanh nghiệp (ERC) đến các giấy phép chuyên ngành và giấy phép lao động.",
+          "Kurosawa Consulting Vietnam cung cấp dịch vụ hỗ trợ toàn diện trong việc xin cấp các giấy phép và văn bản chấp thuận cần thiết để thành lập và vận hành doanh nghiệp tại Việt Nam, từ Giấy chứng nhận đăng ký đầu tư (IRC), Giấy chứng nhận đăng ký doanh nghiệp (ERC) đến các giấy phép chuyên ngành.",
           "Với sự am hiểu sâu sắc về hệ thống cấp phép tại Việt Nam, đội ngũ chuyên gia của chúng tôi hỗ trợ doanh nghiệp thực hiện các thủ tục phức tạp, góp phần đảm bảo quá trình đưa doanh nghiệp vào hoạt động diễn ra thuận lợi."
         ]
       },
@@ -856,11 +855,6 @@
             "title": "Giấy phép chuyên ngành",
             "description": "Hỗ trợ doanh nghiệp xin cấp các giấy phép chuyên ngành cần thiết cho hoạt động kinh doanh.",
             "features": ["Giấy phép sản xuất", "Giấy phép bán lẻ", "Giấy phép xuất nhập khẩu", "Giấy phép liên quan đến thực phẩm"]
-          },
-          {
-            "title": "Giấy phép lao động",
-            "description": "Hỗ trợ thực hiện thủ tục xin cấp giấy phép lao động cho người lao động nước ngoài.",
-            "features": ["Xin giấy phép lao động", "Gia hạn giấy phép lao động", "Thủ tục thị thực", "Thẻ tạm trú"]
           }
         ]
       },
@@ -872,12 +866,6 @@
             "price": "Từ 800 USD",
             "description": "Các thủ tục điều chỉnh IRC",
             "items": ["Thay đổi vốn", "Điều chỉnh ngành, nghề kinh doanh", "Thay đổi địa chỉ", "Các thay đổi khác"]
-          },
-          {
-            "title": "Giấy phép lao động (work permit)",
-            "price": "Từ 1.000 USD/người",
-            "description": "Xin giấy phép lao động cho nhân viên nước ngoài",
-            "items": ["Cấp mới", "Gia hạn", "Hỗ trợ chuẩn bị hồ sơ", "Thủ tục thị thực"]
           },
           {
             "title": "Giấy phép chuyên ngành",
@@ -896,10 +884,6 @@
         {
           "question": "Giấy phép cần thiết có khác nhau theo ngành nghề không?",
           "answer": "Có. Các loại giấy phép cần thiết khác biệt đáng kể tùy theo lĩnh vực kinh doanh. Các ngành như sản xuất, bán lẻ, và ăn uống đều có những yêu cầu giấy phép khác nhau."
-        },
-        {
-          "question": "Điều kiện xin giấy phép lao động cho người nước ngoài là gì?",
-          "answer": "Nhìn chung, người lao động nước ngoài cần có bằng đại học trở lên và ít nhất 3 năm kinh nghiệm làm việc phù hợp, hoặc có trình độ chuyên môn, kỹ thuật đáp ứng yêu cầu đối với từng vị trí. Ngoài ra, vị trí công việc phải đáp ứng các điều kiện pháp luật quy định về việc sử dụng lao động nước ngoài tại Việt Nam."
         },
         {
           "question": "Công ty có hỗ trợ thủ tục gia hạn giấy phép không?",

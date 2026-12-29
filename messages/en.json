@@ -34,7 +34,7 @@
     "ma": "From target identification, due diligence and valuation to transaction execution and post-merger integration (PMI) planning, we provide comprehensive M&A support. With a deep understanding of both international business perspectives and the Vietnamese market, our team facilitates informed decision-making and effective transaction execution.",
     "accounting": "From bookkeeping and monthly and annual closing to tax filing, audit support and consolidated reporting for overseas headquarters, our team provides seamless accounting support, bridging Vietnamese and international accounting standards.",
     "legalLabor": "From contract review and labor law compliance to the development of internal labor regulations and labor dispute resolution, our team’s in-depth knowledge of local regulations helps you manage risks and ensure smooth business operations.",
-    "license": "From Investment Registration Certificates and Enterprise Registration Certificates to industry-specific licenses and work permits, we handle complex application procedures on your behalf to ensure a smooth business launch in Vietnam.",
+    "license": "From Investment Registration Certificates and Enterprise Registration Certificates to industry-specific licenses, we handle complex application procedures on your behalf to ensure a smooth business launch in Vietnam.",
     "other": "From translation and interpretation to real estate consulting, credit investigations and secretarial services, we provide a wide range of support to meet the diverse needs of businesses operating in Vietnam."
   },
   "Header": {
@@ -331,7 +331,7 @@
       "ma": ["Target company search", "Due diligence", "Valuation", "PMI planning and execution"],
       "accounting": ["Bookkeeping services", "Monthly & annual closing", "Tax filing & tax inspection support", "Consolidated reporting for overseas headquarters"],
       "legalLabor": ["Contract drafting & review", "Drafting of Work Rules & Internal Regulations", "Labor Law Advisory Services", "Labor Dispute Resolution Support"],
-      "license": ["Investment Registration Certificate (IRC)", "Enterprise Registration Certificate (ERC)", "Industry-Specific Licensing", "Work Permit Applications"],
+      "license": ["Investment Registration Certificate (IRC)", "Enterprise Registration Certificate (ERC)", "Industry-Specific Licensing"],
       "other": ["Translation & Interpretation", "Real Estate Consulting", "Credit & corporate investigations", "Secretarial services"]
     }
   },
@@ -379,10 +379,10 @@
             "details": ["Applying for Industry-Specific Licenses", "Obtaining import/export licenses", "Obtaining environmental permits", "Other required permits"]
           },
           {
-            "title": "Office selection & work permits",
-            "description": "Office Selection, Lease & Work Permits",
+            "title": "Office selection",
+            "description": "From Office Selection to Lease Signing",
             "duration": "Approx. 1–2 months",
-            "details": ["Office selection & lease", "Obtaining work permits"]
+            "details": ["Office selection & lease"]
           },
           {
             "title": "Business Launch & Operational Support",
@@ -408,7 +408,7 @@
           {
             "title": "Permits & licenses",
             "description": "We support your business in obtaining all industry-specific licenses and permits required",
-            "features": ["Obtaining various licenses and permits", "Obtaining work permits", "Import/export licenses", "Environmental & safety permits"]
+            "features": ["Obtaining various licenses and permits", "Import/export licenses", "Environmental & safety permits"]
           },
           {
             "title": "Labor management",
@@ -472,8 +472,7 @@
         "list": [
           "Japanese CPAs with specialized expertise in accounting and tax due diligence and post-merger integration (PMI), developed through professional experience at Big4 firms in Japan and Ho Chi Minh City.",
           "Vietnamese lawyers with extensive networks among local businesses seeking investment from overseas companies.",
-          "Consultants who have closed multiple M&A deals at a listed M&A brokerage firm",
-          "A manager with over five years of experience in Vietnamese–Japanese business interpretation"
+          "Consultants who have closed multiple M&A deals at a listed M&A brokerage firm"
         ],
         "closing": "Our multidisciplinary team works collaboratively to provide comprehensive support throughout your M&A journey in Vietnam."
       },
@@ -806,7 +805,7 @@
       "ctaTopic": "license applications",
       "overview": {
         "paragraphs": [
-          "Kurosawa Consulting Vietnam provides comprehensive support in obtaining the licenses and permits required to establish and operate a business in Vietnam, from the Investment Registration Certificate (IRC) and Enterprise Registration Certificate (ERC) to industry-specific licenses and work permits.",
+          "Kurosawa Consulting Vietnam provides comprehensive support in obtaining the licenses and permits required to establish and operate a business in Vietnam, from the Investment Registration Certificate (IRC) and Enterprise Registration Certificate (ERC) to industry-specific licenses.",
           "With in-depth knowledge of Vietnam's licensing system, our specialists guide you through complex application procedures and help ensure a smooth business launch."
         ]
       },
@@ -856,11 +855,6 @@
             "title": "Industry-Specific Licenses",
             "description": "Support in obtaining the industry-specific licenses and permits required for your business operations.",
             "features": ["Manufacturing licenses", "Retail licenses", "Import/export licenses", "Food-related permits"]
-          },
-          {
-            "title": "Work permits",
-            "description": "Support in obtaining work permits for foreign employees.",
-            "features": ["Work permit applications", "Work permit renewals", "Visa procedures", "Temporary residence cards"]
           }
         ]
       },
@@ -872,12 +866,6 @@
             "price": "From USD 800",
             "description": "Various IRC amendment procedures",
             "items": ["Change of capital", "Amend business line", "Change of address", "Other amendments"]
-          },
-          {
-            "title": "Work permit",
-            "price": "From USD 1,000/person",
-            "description": "Obtaining work permits for foreign employees.",
-            "items": ["New applications", "Renewals", "Document preparation support", "Visa procedures"]
           },
           {
             "title": "Industry-Specific Licenses",
@@ -896,10 +884,6 @@
         {
           "question": "Do required licenses differ by industry?",
           "answer": "Yes. The required licenses and permits vary significantly by business sector. Manufacturing, retail, and food and beverage each have specific licensing requirements."
-        },
-        {
-          "question": "What are the requirements for a foreign national's work permit?",
-          "answer": "Generally, foreign employees must hold a university degree or higher and have at least three years of relevant work experience, or possess appropriate professional qualifications, depending on the position. In addition, the job position must meet the applicable requirements for employing foreign workers in Vietnam."
         },
         {
           "question": "Do you also support license renewals?",
