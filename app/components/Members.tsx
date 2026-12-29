@@ -8,7 +8,6 @@ type MemberProfile = {
   bullets: string[];
   image?: string;
   /** 写真の余白が大きいため拡大表示する */
-  zoom?: boolean;
 };
 
 type MemberGroup = {
@@ -17,11 +16,11 @@ type MemberGroup = {
 };
 
 // 言語に依存しない構成（氏名・経歴は messages/*.json の Members.people）
-const GROUPS: { key: string; members: { id: string; image: string; zoom?: boolean }[] }[] = [
+const GROUPS: { key: string; members: { id: string; image: string }[] }[] = [
   {
     key: 'japanDesk',
     members: [
-      { id: 'koei', image: '/images/koei-kurosawa.jpg', zoom: true },
+      { id: 'koei', image: '/images/koei-kurosawa-portrait.jpg' },
       { id: 'ngan', image: '/images/Nguyen-ngoc-kim-ngan.jpg' },
       { id: 'honda', image: '/images/yuya-honda.jpg' },
     ],
@@ -111,9 +110,7 @@ export default async function Members() {
                             src={member.image}
                             alt={member.name}
                             fill
-                            className={`object-cover ${
-                              member.zoom ? 'scale-115' : ''
-                            }`}
+                            className="object-cover scale-[1.03]"
                             sizes="(max-width: 640px) 160px, (max-width: 768px) 192px, 224px"
                           />
                         </div>
