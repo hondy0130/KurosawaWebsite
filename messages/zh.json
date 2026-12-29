@@ -121,8 +121,6 @@
     "messagePlaceholder": "请填写您的咨询内容",
     "submit": "提交",
     "submitting": "提交中...",
-    "download": "下载公司资料",
-    "downloadAlert": "{name} 您好：\n\n即将开始下载公司资料。\n\n我们已记录您填写的信息。",
     "privacyNote": "您填写的信息仅用于回复咨询及提供资料。",
     "requiredNote": "※ 请填写所有必填项（姓名、公司名称、电子邮箱、咨询内容）",
     "success": "已收到您的咨询，负责人员将尽快与您联系。",

@@ -121,8 +121,6 @@
     "messagePlaceholder": "Please describe your inquiry",
     "submit": "Send",
     "submitting": "Sending...",
-    "download": "Download company profile",
-    "downloadAlert": "Dear {name},\n\nYour company profile download will begin shortly.\n\nThank you — the information you provided has been successfully recorded.",
     "privacyNote": "The information you provide will be used solely to respond to your inquiry and to send you materials.",
     "requiredNote": "* Please fill in all required fields (Name, Company, Email, Inquiry details).",
     "success": "Thank you for your inquiry. We will get back to you shortly.",

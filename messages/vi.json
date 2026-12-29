@@ -121,8 +121,6 @@
     "messagePlaceholder": "Vui lòng nhập nội dung cần tư vấn",
     "submit": "Gửi",
     "submitting": "Đang gửi...",
-    "download": "Tải hồ sơ công ty",
-    "downloadAlert": "Kính gửi {name},\n\nQuá trình tải xuống hồ sơ công ty sẽ bắt đầu.\n\nChúng tôi đã ghi nhận thông tin quý khách cung cấp.",
     "privacyNote": "Thông tin quý khách cung cấp chỉ được sử dụng để phản hồi liên hệ và gửi tài liệu.",
     "requiredNote": "* Vui lòng nhập đầy đủ các mục bắt buộc (Họ và tên, Tên công ty, Email, Nội dung liên hệ).",
     "success": "Chúng tôi đã nhận được liên hệ của quý khách. Nhân viên phụ trách sẽ phản hồi trong thời gian sớm nhất.",

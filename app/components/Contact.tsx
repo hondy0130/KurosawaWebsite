@@ -86,13 +86,6 @@ export default function Contact() {
     }
   };
 
-  const handleDownload = (e: React.MouseEvent<HTMLButtonElement>) => {
-    e.preventDefault();
-    if (!isFormValid) return;
-
-    alert(t('downloadAlert', { name: formData.name }));
-  };
-
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
   ) => {
@@ -372,7 +365,7 @@ export default function Contact() {
                 </div>
               )}
 
-              <div className="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
+              <div className="pt-2 grid">
                 {/* 送信ボタン */}
                 <button
                   type="submit"
@@ -384,28 +377,6 @@ export default function Contact() {
                   }`}
                 >
                   {isSubmitting ? t('submitting') : t('submit')}
-                </button>
-
-                {/* 企業資料ダウンロードボタン */}
-                <button
-                  type="button"
-                  onClick={handleDownload}
-                  disabled={!isFormValid}
-                  className={`h-10 sm:h-11 md:h-12 text-xs sm:text-sm tracking-[0.2em] sm:tracking-widest transition-all duration-300 flex items-center justify-center gap-2 ${
-                    isFormValid
-                      ? 'border-2 border-[#84ab52] text-[#84ab52] hover:bg-[#84ab52] hover:text-white cursor-pointer'
-                      : 'border-2 border-gray-300 text-gray-400 cursor-not-allowed opacity-60'
-                  }`}
-                >
-                  <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
-                    />
-                  </svg>
-                  {t('download')}
                 </button>
               </div>
 
