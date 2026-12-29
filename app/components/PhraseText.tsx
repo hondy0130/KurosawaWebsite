@@ -16,7 +16,7 @@ export function splitPhrases(text: string): string[] {
 
 // ベトナム語は1つの単語が空白で分かれるため、途中で改行されると読みにくい語をつなぐ
 const VI_COMPOUNDS =
-  /lao động|pháp lý|pháp luật|doanh nghiệp|Việt Nam|Nhật Bản|kinh doanh|đầu tư|giấy phép|chứng nhận|kế toán|kiểm toán|báo cáo|hợp đồng|thủ tục|chiến lược|thị trường|dịch vụ|tư vấn|hỗ trợ|chuyên gia|chuyên sâu|chuyên ngành|hoạt động|vận hành|hiệu quả|giải pháp|giải quyết|tranh chấp|rủi ro|quy định|nội quy|đội ngũ|đăng ký|triển khai|thành lập|công ty/gi;
+  /kiểm toán viên|kế toán viên|lao động|pháp lý|pháp luật|doanh nghiệp|Việt Nam|Nhật Bản|kinh doanh|đầu tư|giấy phép|chứng nhận|kế toán|kiểm toán|báo cáo|hợp đồng|thủ tục|chiến lược|thị trường|dịch vụ|tư vấn|hỗ trợ|chuyên gia|chuyên sâu|chuyên ngành|hoạt động|vận hành|hiệu quả|giải pháp|giải quyết|tranh chấp|rủi ro|quy định|nội quy|đội ngũ|đăng ký|triển khai|thành lập|công ty|khách hàng|nhân viên|bình quân|hằng năm|tăng trưởng|công chứng|Hàn Quốc|Trung Quốc|Hoa kiều|Âu Mỹ|\d+ người/gi;
 
 /**
  * 単語の途中で改行されないようにする。
@@ -24,7 +24,7 @@ const VI_COMPOUNDS =
  */
 export default function PhraseText({ children }: { children: string }) {
   const locale = useLocale();
-  if (locale === 'vi') return children.replace(VI_COMPOUNDS, (w) => w.replace(' ', '\u00a0'));
+  if (locale === 'vi') return children.replace(VI_COMPOUNDS, (w) => w.replace(/ /g, '\u00a0'));
   if (locale !== 'ja') return children;
   return (
     <span className="[line-break:strict] [overflow-wrap:anywhere] [word-break:keep-all]">
