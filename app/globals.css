@@ -1,5 +1,33 @@
 @import 'tailwindcss';
 
+/* フォント読み込み中の代替表示。文字幅を本来のフォントに近づけ、表示のずれを抑える */
+@font-face {
+  font-family: 'Noto Sans JP Fallback';
+  src: local(Arial);
+  ascent-override: 110.73%;
+  descent-override: 27.49%;
+  line-gap-override: 0%;
+  size-adjust: 104.76%;
+}
+
+@font-face {
+  font-family: 'Noto Sans SC Fallback';
+  src: local(Arial);
+  ascent-override: 110.73%;
+  descent-override: 27.49%;
+  line-gap-override: 0%;
+  size-adjust: 104.76%;
+}
+
+@font-face {
+  font-family: 'Noto Sans Fallback';
+  src: local(Arial);
+  ascent-override: 100.54%;
+  descent-override: 27.56%;
+  line-gap-override: 0%;
+  size-adjust: 106.33%;
+}
+
 :root {
   --background: #ffffff;
   --foreground: #1a1a1a;
@@ -10,6 +38,9 @@
   --light-gray: #f8f8f8;
   --dark-gray: #2e2e2e;
   --hero-bg: #e8ebe8;
+  --font-noto-sans-jp: 'Noto Sans JP Variable', 'Noto Sans JP Fallback';
+  --font-noto-sans-sc: 'Noto Sans SC Variable', 'Noto Sans SC Fallback';
+  --font-noto-sans: 'Noto Sans Variable', 'Noto Sans Fallback';
 }
 
 @theme inline {
@@ -21,8 +52,7 @@
   --color-neutral: var(--neutral-gray);
   --color-light: var(--light-gray);
   --color-dark: var(--dark-gray);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-noto-sans-jp);
 }
 
 body {

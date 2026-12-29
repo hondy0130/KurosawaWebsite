@@ -1,8 +1,11 @@
 import type { Metadata, Viewport } from 'next';
-import { Geist, Geist_Mono, Noto_Sans, Noto_Sans_JP, Noto_Sans_SC } from 'next/font/google';
 import { notFound } from 'next/navigation';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
+// フォントはサイトに同梱する（ビルド時に Google へ取得しに行くと、応答の形式によってビルドが失敗するため）
+import '@fontsource-variable/noto-sans-jp/wght.css';
+import '@fontsource-variable/noto-sans/wght.css'; // ベトナム語の声調記号付き文字用
+import '@fontsource-variable/noto-sans-sc/wght.css'; // 中国語（簡体字）用
 import '../globals.css';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
@@ -16,41 +19,6 @@ import { toJsonLd,
 import GoogleAnalytics from '../components/GoogleAnalytics';
 import { routing, OG_LOCALES, type Locale } from '@/i18n/routing';
 import { SITE_URL, SITE_NAME, buildAlternates, localizedUrl } from '../lib/seo';
-
-const geistSans = Geist({
-  variable: '--font-geist-sans',
-  subsets: ['latin'],
-});
-
-const geistMono = Geist_Mono({
-  variable: '--font-geist-mono',
-  subsets: ['latin'],
-});
-
-const notoSansJP = Noto_Sans_JP({
-  weight: ['300', '400', '500', '600', '700'],
-  subsets: ['latin'],
-  variable: '--font-noto-sans-jp',
-  display: 'swap',
-});
-
-/* ベトナム語の声調記号付き文字用 */
-const notoSans = Noto_Sans({
-  weight: ['300', '400', '500', '600', '700'],
-  subsets: ['latin', 'vietnamese'],
-  variable: '--font-noto-sans',
-  display: 'swap',
-  preload: false,
-});
-
-/* 中国語（簡体字）用 */
-const notoSansSC = Noto_Sans_SC({
-  weight: ['300', '400', '500', '600', '700'],
-  subsets: ['latin'],
-  variable: '--font-noto-sans-sc',
-  display: 'swap',
-  preload: false,
-});
 
 /* クライアントコンポーネント（'use client'）が参照する翻訳の名前空間 */
 const CLIENT_NAMESPACES = [
@@ -215,9 +183,7 @@ export default async function LocaleLayout({
           }}
         />
       </head>
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} ${notoSansJP.variable} ${notoSans.variable} ${notoSansSC.variable} antialiased`}
-      >
+      <body className="antialiased">
         <GoogleAnalytics />
         <NextIntlClientProvider locale={locale} messages={messages}>
           <LenisProvider>

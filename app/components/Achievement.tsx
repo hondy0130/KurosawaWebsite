@@ -44,7 +44,7 @@ export default async function Achievement() {
               >
                 {/* 数値部分 */}
                 <div className="mb-2 sm:mb-3 whitespace-nowrap group-hover:scale-105 transition-transform duration-300">
-                  <span className="text-3xl sm:text-4xl md:text-5xl xl:text-6xl font-extrabold text-[#6f9b3e] tracking-tight">
+                  <span className="text-3xl sm:text-4xl md:text-5xl xl:text-6xl font-bold text-[#6f9b3e] tracking-tight">
                     {stat.value}
                   </span>
                   <span className="ml-1 text-lg sm:text-xl md:text-2xl xl:text-3xl font-normal text-gray-700">
@@ -52,7 +52,7 @@ export default async function Achievement() {
                   </span>
                 </div>
                 {/* ラベル部分 */}
-                <div className="text-sm sm:text-base md:text-base text-gray-600 tracking-wide font-light leading-relaxed text-balance [overflow-wrap:anywhere] [word-break:keep-all]">
+                <div className="text-sm sm:text-base md:text-base text-gray-600 tracking-normal sm:tracking-wide font-light leading-relaxed text-balance [overflow-wrap:anywhere] [word-break:keep-all]">
                   <PhraseText>{stat.main}</PhraseText>
                   {stat.note && (
                     <span className="mt-1 block text-xs sm:text-sm tracking-normal text-balance">

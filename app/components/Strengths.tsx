@@ -28,7 +28,7 @@ export default async function Strengths() {
               key={idx}
               className="bg-white/95 rounded-2xl border border-[#dde7d7] shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 px-6 py-7 sm:px-7 sm:py-8"
             >
-              <h3 className="text-base sm:text-lg font-extrabold text-[#84ab52] mb-3 sm:mb-4">
+              <h3 className="text-base sm:text-lg font-bold text-[#84ab52] mb-3 sm:mb-4">
                 <PhraseText>{item.title}</PhraseText>
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
