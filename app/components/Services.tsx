@@ -2,6 +2,7 @@
 
 import { useState, useRef, useEffect, useCallback } from 'react';
 import { useTranslations } from 'next-intl';
+import PhraseText from '@/app/components/PhraseText';
 import { Link } from '@/i18n/navigation';
 
 type ServiceKey = 'establishment' | 'ma' | 'accounting' | 'legalLabor' | 'license' | 'other';
@@ -265,13 +266,13 @@ export default function Services() {
                 <div className="p-6 space-y-4">
                   <h3 className="text-xl font-light text-black leading-tight">
                     {service.titleLines?.map((line: string, i: number) => (
-                      <span key={i} className="block">
-                        {line}
+                      <span key={i} className="block text-balance">
+                        <PhraseText>{line}</PhraseText>
                       </span>
                     )) || service.title}
                   </h3>
-                  <p className="text-sm text-black/60 leading-relaxed line-clamp-3">
-                    {service.description}
+                  <p className="text-sm text-black/60 leading-relaxed line-clamp-5">
+                    <PhraseText>{service.description}</PhraseText>
                   </p>
                   <div className="flex flex-wrap gap-3">
                     <Link
@@ -372,13 +373,13 @@ export default function Services() {
                     </p>
                     <h3 className="text-2xl md:text-3xl lg:text-4xl font-light text-black leading-tight">
                       {service.titleLines?.map((line: string, i: number) => (
-                        <span key={i} className="block">
-                          {line}
+                        <span key={i} className="block text-balance">
+                          <PhraseText>{line}</PhraseText>
                         </span>
                       )) || service.title}
                     </h3>
                     <p className="text-sm md:text-base lg:text-lg text-black/70 leading-relaxed max-w-prose">
-                      {service.description}
+                      <PhraseText>{service.description}</PhraseText>
                     </p>
                     <div className="flex flex-wrap gap-4">
                       <Link

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Contact from '@/app/components/Contact';
+import PhraseText from '@/app/components/PhraseText';
 import { SERVICES } from '@/app/components/services/serviceConfig';
 import { pageMetadata } from '@/app/lib/seo';
 import { Link } from '@/i18n/navigation';
@@ -119,7 +120,7 @@ export default async function ServicesPage({ params }: Props) {
 
                       {/* 説明文 */}
                       <p className="text-sm text-gray-600 leading-relaxed mb-6">
-                        {service.description}
+                        <PhraseText>{service.description}</PhraseText>
                       </p>
 
                       {/* 特徴リスト */}

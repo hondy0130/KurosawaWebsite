@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import { getTranslations } from 'next-intl/server';
+import PhraseText from '@/app/components/PhraseText';
 import { Link } from '@/i18n/navigation';
 import type { ServiceConfig } from './serviceConfig';
 
@@ -51,7 +52,7 @@ export default async function ServiceHero({ service }: { service: ServiceConfig 
               ))}
             </h1>
             <p className="text-base md:text-lg text-gray-600 font-light leading-relaxed">
-              {td(service.key)}
+              <PhraseText>{td(service.key)}</PhraseText>
             </p>
           </div>
 
