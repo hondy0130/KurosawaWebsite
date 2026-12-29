@@ -102,8 +102,7 @@ export default async function Footer() {
               <li className="text-gray-400">
                 <div className="font-light text-white mb-2 tracking-wide">Hanoi Office</div>
                 <div className="font-light">
-                  22F, Ngoc Khanh Plaza Building, No.1 Pham Huy Thong Street, Ngoc Khanh Ward, Ba
-                  Dinh District, Hanoi
+                  Room 1620, 16th Floor, Icon4 Tower, 243A De La Thanh, Lang Ward, Hanoi City, Vietnam
                 </div>
                 <a
                   href="tel:+84902852032"

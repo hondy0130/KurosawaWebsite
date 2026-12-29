@@ -147,8 +147,7 @@ export default function Contact() {
                 Hanoi Office
               </h3>
               <p className="text-xs sm:text-sm text-[#5A5A5A] leading-relaxed">
-                22F, Ngoc Khanh Plaza Building, No.1 Pham Huy Thong Street, Ngoc Khanh Ward, Ba Dinh
-                District, Hanoi
+                Room 1620, 16th Floor, Icon4 Tower, 243A De La Thanh, Lang Ward, Hanoi City, Vietnam
               </p>
               <a
                 href="tel:+84902852032"

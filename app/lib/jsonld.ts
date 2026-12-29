@@ -47,9 +47,9 @@ export function getOrganizationJsonLd(description: string) {
       {
         '@type': 'PostalAddress',
         streetAddress:
-          '22F, Ngoc Khanh Plaza Building, No.1 Pham Huy Thong Street',
+          'Room 1620, 16th Floor, Icon4 Tower, 243A De La Thanh',
         addressLocality: 'Hanoi',
-        addressRegion: 'Ba Dinh District',
+        addressRegion: 'Lang Ward',
         addressCountry: 'VN',
       },
     ],
@@ -137,15 +137,10 @@ export function getHanoiOfficeJsonLd() {
     address: {
       '@type': 'PostalAddress',
       streetAddress:
-        '22F, Ngoc Khanh Plaza Building, No.1 Pham Huy Thong Street',
+        'Room 1620, 16th Floor, Icon4 Tower, 243A De La Thanh',
       addressLocality: 'Hanoi',
-      addressRegion: 'Ba Dinh District',
+      addressRegion: 'Lang Ward',
       addressCountry: 'VN',
-    },
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: 21.0285,
-      longitude: 105.8109,
     },
     priceRange: '$$',
     areaServed: {
