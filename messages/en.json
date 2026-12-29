@@ -30,7 +30,7 @@
     "other": "Other Services"
   },
   "ServiceDescriptions": {
-    "establishment": "From market research and market entry strategy to company incorporation, licensing, recruitment and back-office setup, our team combines in-depth knowledge of local regulations and business practices to support your business at every stage, from planning to implementation.",
+    "establishment": "From market research and market entry strategy to company incorporation, licensing and back-office setup, our team combines in-depth knowledge of local regulations and business practices to support your business at every stage, from planning to implementation.",
     "ma": "From target identification, due diligence and valuation to transaction execution and post-merger integration (PMI) planning, we provide comprehensive M&A support. With a deep understanding of both international business perspectives and the Vietnamese market, our team facilitates informed decision-making and effective transaction execution.",
     "accounting": "From bookkeeping and monthly and annual closing to tax filing, audit support and consolidated reporting for overseas headquarters, our team provides seamless accounting support, bridging Vietnamese and international accounting standards.",
     "legalLabor": "From contract review and labor law compliance to the development of internal labor regulations and labor dispute resolution, our team’s in-depth knowledge of local regulations helps you manage risks and ensure smooth business operations.",
@@ -58,7 +58,7 @@
     "sitemap": "Sitemap"
   },
   "Hero": {
-    "lead1": "From market entry and company establishment to M&A advisory, employer-of-record services and post-launch support, we provide comprehensive solutions at every stage of your business journey in Vietnam.",
+    "lead1": "From market entry and company establishment to M&A advisory and post-launch support, we provide comprehensive solutions at every stage of your business journey in Vietnam.",
     "lead2": "We provide comprehensive support for your business in Vietnam, covering accounting, tax, legal and labor matters.",
     "ctaConsult": "Book a Free Consultation",
     "ctaServices": "Our Services"
@@ -117,15 +117,6 @@
     "phonePlaceholder": "+84 28 1234 5678",
     "service": "Service of interest",
     "serviceSelect": "Please select",
-    "serviceOptions": {
-      "strategy": "Business strategy consulting",
-      "dx": "Business transformation / DX",
-      "organization": "Organization & talent development",
-      "it": "IT strategy / PMO",
-      "marketing": "Marketing strategy",
-      "risk": "Risk management",
-      "other": "Other"
-    },
     "message": "Inquiry details",
     "messagePlaceholder": "Please describe your inquiry",
     "submit": "Send",
@@ -361,7 +352,7 @@
       "ctaTopic": "entering Vietnam",
       "overview": {
         "paragraphs": [
-          "Kurosawa Consulting Vietnam provides comprehensive support for international companies entering the Vietnamese market. From market research and company establishment to licensing, recruitment and ongoing operational support, we deliver integrated solutions through a one-stop service.",
+          "Kurosawa Consulting Vietnam provides comprehensive support for international companies entering the Vietnamese market. From market research and company establishment to licensing and ongoing operational support, we deliver integrated solutions through a one-stop service.",
           "Our team of specialists combines in-depth knowledge of Vietnam's regulations and business practices to recommend the most suitable market entry structure for your business objectives and ensure a smooth establishment process. With extensive local experience and multilingual support, we provide reliable guidance and comprehensive assistance to foreign businesses, including those entering Vietnam for the first time."
         ]
       },
@@ -379,7 +370,7 @@
             "title": "Incorporation procedures",
             "description": "From investment registration to enterprise registration",
             "duration": "Approx. 2–3 months",
-            "details": ["Obtaining the Investment Registration Certificate (IRC)", "Obtaining the Enterprise Registration Certificate (ERC)", "Prepare the charter & internal regulations", "Opening bank accounts"]
+            "details": ["Obtaining the Investment Registration Certificate (IRC)", "Obtaining the Enterprise Registration Certificate (ERC)", "Prepare the charter & internal regulations"]
           },
           {
             "title": "Obtaining Permits & Licenses",
@@ -388,10 +379,10 @@
             "details": ["Applying for Industry-Specific Licenses", "Obtaining import/export licenses", "Obtaining environmental permits", "Other required permits"]
           },
           {
-            "title": "Office setup & recruitment",
-            "description": "Office Establishment & Initial Staff Recruitment",
+            "title": "Office selection & work permits",
+            "description": "Office Selection, Lease & Work Permits",
             "duration": "Approx. 1–2 months",
-            "details": ["Office selection & lease", "Fit-out & equipment arrangements", "Recruitment support", "Obtaining work permits"]
+            "details": ["Office selection & lease", "Obtaining work permits"]
           },
           {
             "title": "Business Launch & Operational Support",
@@ -420,9 +411,9 @@
             "features": ["Obtaining various licenses and permits", "Obtaining work permits", "Import/export licenses", "Environmental & safety permits"]
           },
           {
-            "title": "Recruitment & labor management",
-            "description": "Support from hiring talented people to labor management.",
-            "features": ["Recruitment & Staffing Support", "Prepare internal labor regulations", "Payroll & social insurance", "Labor dispute resolution support"]
+            "title": "Labor management",
+            "description": "Support covering internal labor regulations, payroll and labor dispute resolution.",
+            "features": ["Prepare internal labor regulations", "Payroll & social insurance", "Labor dispute resolution support"]
           }
         ]
       },
@@ -433,19 +424,19 @@
             "title": "Subsidiary establishment",
             "price": "From USD 3,000",
             "description": "Includes obtaining the IRC and ERC, preparing the company charter, etc.",
-            "items": ["IRC/ERC procedures", "Prepare charter & internal regulations", "Bank account opening support", "Regulatory filings & notifications support"]
+            "items": ["IRC/ERC procedures", "Prepare charter & internal regulations", "Regulatory filings & notifications support"]
           },
           {
             "title": "Representative office establishment",
             "price": "From USD 2,000",
             "description": "Includes obtaining the representative office license",
-            "items": ["License application", "Preparation of required documents", "Bank account opening support", "Regulatory filings & notifications support"]
+            "items": ["License application", "Preparation of required documents", "Regulatory filings & notifications support"]
           },
           {
             "title": "Branch establishment",
             "price": "From USD 2,500",
             "description": "Includes obtaining the branch license",
-            "items": ["Branch license application", "Preparation of required documents", "Bank account opening support", "Regulatory filings & notifications support"]
+            "items": ["Branch license application", "Preparation of required documents", "Regulatory filings & notifications support"]
           }
         ],
         "note": "* The prices listed above are for reference purposes only. Please contact us for a detailed quotation."
@@ -801,10 +792,6 @@
           "answer": "In Vietnam, contracts should generally be prepared in Vietnamese or accompanied by a Vietnamese translation. In the event of a dispute, the Vietnamese version may take precedence, depending on the applicable regulations and the parties' agreement."
         },
         {
-          "question": "Do you also support work permits for foreign employees?",
-          "answer": "Yes, we support work permit applications for foreign nationals. Please see our License Applications service for details."
-        },
-        {
           "question": "Can you provide prompt support in the event of a labor dispute?",
           "answer": "Yes, we respond promptly to urgent labor issues. Please contact us by phone or email first."
         },
@@ -943,7 +930,7 @@
           {
             "title": "Real estate consulting",
             "description": "Support from selecting offices and factory sites to signing leases.",
-            "features": ["Office search", "Factory site selection", "Lease negotiation", "Fit-out arrangements"]
+            "features": ["Office search", "Factory site selection", "Lease negotiation"]
           },
           {
             "title": "Credit & Corporate Investigations",

@@ -58,7 +58,7 @@
     "sitemap": "Sơ đồ trang"
   },
   "Hero": {
-    "lead1": "Từ tư vấn gia nhập thị trường, thành lập doanh nghiệp, tư vấn mua bán và sáp nhập, dịch vụ nhân sự thuê ngoài (EOR) đến hỗ trợ sau khi doanh nghiệp đi vào hoạt động, chúng tôi cung cấp các giải pháp toàn diện, đồng hành cùng doanh nghiệp trong từng giai đoạn phát triển tại Việt Nam.",
+    "lead1": "Từ tư vấn gia nhập thị trường, thành lập doanh nghiệp, tư vấn mua bán và sáp nhập đến hỗ trợ sau khi doanh nghiệp đi vào hoạt động, chúng tôi cung cấp các giải pháp toàn diện, đồng hành cùng doanh nghiệp trong từng giai đoạn phát triển tại Việt Nam.",
     "lead2": "Chúng tôi cung cấp các dịch vụ tư vấn và hỗ trợ toàn diện cho doanh nghiệp trong quá trình hoạt động tại Việt Nam, bao gồm kế toán, thuế, pháp lý và lao động.",
     "ctaConsult": "Đặt lịch tư vấn miễn phí",
     "ctaServices": "Chi tiết dịch vụ"
@@ -117,15 +117,6 @@
     "phonePlaceholder": "028 1234 5678",
     "service": "Dịch vụ quan tâm",
     "serviceSelect": "Vui lòng chọn",
-    "serviceOptions": {
-      "strategy": "Tư vấn chiến lược kinh doanh",
-      "dx": "Cải cách nghiệp vụ / Chuyển đổi số (DX)",
-      "organization": "Phát triển tổ chức và nhân sự",
-      "it": "Chiến lược CNTT / PMO",
-      "marketing": "Chiến lược marketing",
-      "risk": "Quản trị rủi ro",
-      "other": "Khác"
-    },
     "message": "Nội dung liên hệ",
     "messagePlaceholder": "Vui lòng nhập nội dung cần tư vấn",
     "submit": "Gửi",
@@ -361,7 +352,7 @@
       "ctaTopic": "đầu tư tại Việt Nam",
       "overview": {
         "paragraphs": [
-          "Kurosawa Consulting Vietnam cung cấp dịch vụ hỗ trợ toàn diện cho các doanh nghiệp nước ngoài trong quá trình gia nhập thị trường Việt Nam. Từ nghiên cứu thị trường, thành lập doanh nghiệp, thực hiện thủ tục cấp phép đến tuyển dụng nhân sự và hỗ trợ vận hành sau thành lập, chúng tôi mang đến các giải pháp đồng bộ và xuyên suốt.",
+          "Kurosawa Consulting Vietnam cung cấp dịch vụ hỗ trợ toàn diện cho các doanh nghiệp nước ngoài trong quá trình gia nhập thị trường Việt Nam. Từ nghiên cứu thị trường, thành lập doanh nghiệp, thực hiện thủ tục cấp phép đến hỗ trợ vận hành sau thành lập, chúng tôi mang đến các giải pháp đồng bộ và xuyên suốt.",
           "Đội ngũ chuyên gia của chúng tôi am hiểu sâu sắc các quy định pháp luật và tập quán kinh doanh tại Việt Nam, từ đó tư vấn mô hình gia nhập thị trường phù hợp với định hướng kinh doanh của doanh nghiệp và hỗ trợ quá trình thành lập diễn ra thuận lợi. Với kinh nghiệm thực tiễn phong phú cùng khả năng hỗ trợ đa ngôn ngữ, chúng tôi cung cấp dịch vụ tư vấn và đồng hành toàn diện, giúp các doanh nghiệp nước ngoài tự tin, an tâm gia nhập và phát triển tại thị trường Việt Nam."
         ]
       },
@@ -379,7 +370,7 @@
             "title": "Thủ tục thành lập pháp nhân",
             "description": "Từ đăng ký đầu tư đến đăng ký doanh nghiệp",
             "duration": "Dự kiến: 2–3 tháng",
-            "details": ["Xin Giấy chứng nhận đăng ký đầu tư (IRC)", "Xin Giấy chứng nhận đăng ký doanh nghiệp (ERC)", "Soạn điều lệ và quy chế nội bộ", "Mở tài khoản ngân hàng"]
+            "details": ["Xin Giấy chứng nhận đăng ký đầu tư (IRC)", "Xin Giấy chứng nhận đăng ký doanh nghiệp (ERC)", "Soạn điều lệ và quy chế nội bộ"]
           },
           {
             "title": "Xin cấp các loại giấy phép",
@@ -388,10 +379,10 @@
             "details": ["Xin giấy phép chuyên ngành", "Xin giấy phép xuất nhập khẩu", "Xin giấy phép môi trường", "Các giấy phép cần thiết khác"]
           },
           {
-            "title": "Thiết lập văn phòng, tuyển dụng",
-            "description": "Bố trí văn phòng và tuyển dụng nhân sự ban đầu",
+            "title": "Lựa chọn văn phòng, giấy phép lao động",
+            "description": "Lựa chọn, thuê văn phòng và xin giấy phép lao động",
             "duration": "Dự kiến: 1–2 tháng",
-            "details": ["Lựa chọn và ký hợp đồng thuê văn phòng", "Bố trí nội thất, thiết bị", "Hỗ trợ tuyển dụng", "Xin giấy phép lao động"]
+            "details": ["Lựa chọn và ký hợp đồng thuê văn phòng", "Xin giấy phép lao động"]
           },
           {
             "title": "Khởi động hoạt động kinh doanh và hỗ trợ vận hành",
@@ -420,9 +411,9 @@
             "features": ["Xin cấp các loại giấy phép chuyên ngành", "Xin giấy phép lao động", "Giấy phép xuất nhập khẩu", "Giấy phép môi trường, an toàn"]
           },
           {
-            "title": "Tuyển dụng nhân sự & quản lý lao động",
-            "description": "Hỗ trợ từ tuyển dụng nhân tài đến quản lý lao động.",
-            "features": ["Giới thiệu, hỗ trợ tuyển dụng nhân sự", "Soạn nội quy lao động", "Tính lương, bảo hiểm xã hội", "Xử lý tranh chấp lao động"]
+            "title": "Quản lý lao động",
+            "description": "Hỗ trợ từ soạn nội quy lao động, tính lương đến xử lý tranh chấp lao động.",
+            "features": ["Soạn nội quy lao động", "Tính lương, bảo hiểm xã hội", "Xử lý tranh chấp lao động"]
           }
         ]
       },
@@ -433,19 +424,19 @@
             "title": "Thành lập công ty con",
             "price": "Từ 3.000 USD",
             "description": "Bao gồm xin cấp Giấy chứng nhận đăng ký đầu tư (IRC), Giấy chứng nhận đăng ký doanh nghiệp (ERC), soạn điều lệ công ty, v.v.",
-            "items": ["Thủ tục xin IRC/ERC", "Soạn điều lệ, quy chế nội bộ", "Hỗ trợ mở tài khoản ngân hàng", "Hỗ trợ nộp hồ sơ kê khai, thông báo"]
+            "items": ["Thủ tục xin IRC/ERC", "Soạn điều lệ, quy chế nội bộ", "Hỗ trợ nộp hồ sơ kê khai, thông báo"]
           },
           {
             "title": "Thành lập văn phòng đại diện",
             "price": "Từ 2.000 USD",
             "description": "Bao gồm thủ tục xin giấy phép thành lập văn phòng đại diện",
-            "items": ["Nộp hồ sơ xin giấy phép", "Chuẩn bị hồ sơ cần thiết", "Hỗ trợ mở tài khoản ngân hàng", "Hỗ trợ nộp hồ sơ kê khai, thông báo"]
+            "items": ["Nộp hồ sơ xin giấy phép", "Chuẩn bị hồ sơ cần thiết", "Hỗ trợ nộp hồ sơ kê khai, thông báo"]
           },
           {
             "title": "Thành lập chi nhánh",
             "price": "Từ 2.500 USD",
             "description": "Bao gồm thủ tục xin giấy phép thành lập chi nhánh",
-            "items": ["Nộp hồ sơ xin giấy phép chi nhánh", "Chuẩn bị hồ sơ cần thiết", "Hỗ trợ mở tài khoản ngân hàng", "Hỗ trợ nộp hồ sơ kê khai, thông báo"]
+            "items": ["Nộp hồ sơ xin giấy phép chi nhánh", "Chuẩn bị hồ sơ cần thiết", "Hỗ trợ nộp hồ sơ kê khai, thông báo"]
           }
         ],
         "note": "* Các mức giá trên chỉ mang tính tham khảo. Vui lòng liên hệ với chúng tôi để nhận báo giá chi tiết phù hợp."
@@ -801,10 +792,6 @@
           "answer": "Tại Việt Nam, hợp đồng nên được lập bằng tiếng Việt hoặc kèm theo bản dịch tiếng Việt. Trong trường hợp phát sinh tranh chấp, bản tiếng Việt có thể được ưu tiên áp dụng, tùy thuộc vào quy định pháp luật liên quan và thỏa thuận giữa các bên."
         },
         {
-          "question": "Công ty có hỗ trợ xin giấy phép lao động cho người nước ngoài không?",
-          "answer": "Có, chúng tôi hỗ trợ thủ tục xin giấy phép lao động (work permit) cho người nước ngoài. Chi tiết vui lòng xem dịch vụ Xin cấp các loại giấy phép."
-        },
-        {
           "question": "Khi xảy ra tranh chấp lao động, công ty có thể hỗ trợ ngay lập tức không?",
           "answer": "Có, chúng tôi xử lý nhanh chóng cả các vấn đề lao động khẩn cấp. Vui lòng liên hệ qua điện thoại hoặc email trước."
         },
@@ -943,7 +930,7 @@
           {
             "title": "Tư vấn bất động sản",
             "description": "Hỗ trợ từ lựa chọn văn phòng, đất nhà xưởng đến ký hợp đồng.",
-            "features": ["Tìm kiếm văn phòng", "Lựa chọn đất nhà xưởng", "Đàm phán hợp đồng thuê", "Sắp xếp thi công nội thất"]
+            "features": ["Tìm kiếm văn phòng", "Lựa chọn đất nhà xưởng", "Đàm phán hợp đồng thuê"]
           },
           {
             "title": "Điều tra tín dụng và Điều tra doanh nghiệp",

@@ -28,6 +28,16 @@ const LOCALE_NAMES: Record<string, string> = {
   zh: '中国語 (中文)',
 };
 
+// フォームの選択値 → メールに記載する日本語のサービス名
+const SERVICE_NAMES: Record<string, string> = {
+  establishment: 'ベトナム拠点設立',
+  ma: 'M&Aアドバイザリー',
+  accounting: '会計税務コンサルティング',
+  legalLabor: '法務及び労務相談',
+  license: '各種ライセンス申請',
+  other: 'その他業務',
+};
+
 function buildEmailBody(data: ContactFormData & { locale?: string }): string {
   const localeName = data.locale ? (LOCALE_NAMES[data.locale] ?? data.locale) : '日本語';
   return `
@@ -46,7 +56,7 @@ ${data.company}
 ${data.email}
 
 ${data.phone ? `【電話番号】\n${data.phone}\n` : ''}
-${data.service ? `【ご希望のサービス】\n${data.service}\n` : ''}
+${data.service ? `【ご希望のサービス】\n${SERVICE_NAMES[data.service] ?? data.service}\n` : ''}
 
 【お問い合わせ内容】
 ${data.message}

@@ -11,6 +11,7 @@ import {
 
 export default function Contact() {
   const t = useTranslations('Contact');
+  const tn = useTranslations('ServiceNames');
   const locale = useLocale();
   const [formData, setFormData] = useState<ContactFormData>({ ...INITIAL_FORM_DATA });
 
@@ -331,13 +332,12 @@ export default function Contact() {
                   className="w-full px-4 py-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-[#84ab52] focus:border-transparent text-base"
                 >
                   <option value="">{t('serviceSelect')}</option>
-                  <option value="strategy">{t('serviceOptions.strategy')}</option>
-                  <option value="dx">{t('serviceOptions.dx')}</option>
-                  <option value="organization">{t('serviceOptions.organization')}</option>
-                  <option value="it">{t('serviceOptions.it')}</option>
-                  <option value="marketing">{t('serviceOptions.marketing')}</option>
-                  <option value="risk">{t('serviceOptions.risk')}</option>
-                  <option value="other">{t('serviceOptions.other')}</option>
+                  <option value="establishment">{tn('establishment')}</option>
+                  <option value="ma">{tn('ma')}</option>
+                  <option value="accounting">{tn('accounting')}</option>
+                  <option value="legalLabor">{tn('legalLabor')}</option>
+                  <option value="license">{tn('license')}</option>
+                  <option value="other">{tn('other')}</option>
                 </select>
               </div>
 
