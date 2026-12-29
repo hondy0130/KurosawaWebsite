@@ -183,12 +183,12 @@ export default function Contact() {
                     https://www.kurosawa.gr.jp/
                   </a>
                   <a
-                    href="http://kurosawa-vn.com/"
+                    href="https://www.kurosawa-vn.net/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-xs sm:text-sm text-[#84ab52] hover:underline break-all"
                   >
-                    http://kurosawa-vn.com/
+                    https://www.kurosawa-vn.net/
                   </a>
                 </div>
               </div>

@@ -229,5 +229,5 @@ export function getArticleJsonLd(article: {
  * CMS 由来のタイトル等に "</script>" が含まれても script タグを抜け出せないよう、< をエスケープする
  */
 export function toJsonLd(data: unknown): string {
-  return JSON.stringify(data).replace(/</g, '\u003c');
+  return JSON.stringify(data).replace(/</g, '\\u003c');
 }

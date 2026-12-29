@@ -85,12 +85,12 @@ export default async function CompanyInfo() {
                   https://www.kurosawa.gr.jp/
                 </a>
                 <a
-                  href="http://kurosawa-vn.com/"
+                  href="https://www.kurosawa-vn.net/"
                   className="text-[#84ab52] hover:underline break-all"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  http://kurosawa-vn.com/
+                  https://www.kurosawa-vn.net/
                 </a>
               </div>
             </div>

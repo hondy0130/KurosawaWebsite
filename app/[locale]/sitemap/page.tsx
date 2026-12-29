@@ -28,6 +28,7 @@ export default async function SitemapPage({ params }: Props) {
   const th = await getTranslations('Header');
   const tf = await getTranslations('Footer');
   const tn = await getTranslations('ServiceNames');
+  const tnews = await getTranslations('News');
 
   const groups: { title: string; links: LinkItem[] }[] = [
     {
@@ -37,7 +38,7 @@ export default async function SitemapPage({ params }: Props) {
           href: '/',
           label: th('home'),
           children: [
-            { href: '/#news', label: tf('news') },
+            { href: '/#news', label: tnews('heading') },
             { href: '/#contact', label: th('consultation') },
             { href: '/#faq', label: tf('faq') },
           ],

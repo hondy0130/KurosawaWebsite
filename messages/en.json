@@ -1,41 +1,41 @@
 {
   "Meta": {
     "defaultTitle": "Kurosawa Consulting Vietnam | Vietnam Business Consulting",
-    "description": "A full-service consulting firm supporting Japanese and foreign companies entering and operating in Vietnam — from company establishment and M&A advisory to accounting, tax, legal and labor matters.",
+    "description": "Your trusted consulting partner in Vietnam, delivering integrated professional services across business establishment, M&A advisory, accounting, taxation, legal compliance and human resource management.",
     "keywords": [
-      "Vietnam market entry",
-      "Vietnam consulting",
+      "Vietnam Market Entry",
+      "Vietnam Business Consulting",
       "Japanese companies in Vietnam",
       "Vietnam M&A",
-      "company establishment in Vietnam",
+      "Company Incorporation in Vietnam",
       "Vietnam accounting",
       "Vietnam tax",
-      "Ho Chi Minh City consulting",
+      "Ho Chi Minh consulting",
       "Hanoi consulting",
       "Kurosawa Consulting Vietnam"
     ],
-    "orgDescription": "A full-service consulting firm supporting companies entering and operating in Vietnam"
+    "orgDescription": "A full-service consulting firm providing end-to-end support for companies establishing and conducting business in Vietnam."
   },
   "LanguageSwitcher": {
     "label": "Select language"
   },
   "ServiceNames": {
-    "list": "All Services",
-    "establishment": "Business Establishment in Vietnam",
+    "list": "Our Services",
+    "establishment": "Business Setup and Establishment in Vietnam",
     "establishmentSub": "Subsidiary / Representative Office / Branch",
-    "ma": "M&A Advisory",
-    "accounting": "Accounting & Tax Consulting",
-    "legalLabor": "Legal & Labor Advisory",
-    "license": "License Applications",
+    "ma": "M&A Advisory Services",
+    "accounting": "Accounting and Tax Advisory Services",
+    "legalLabor": "Legal and Labor Advisory Services",
+    "license": "Licensing and Permit Applications",
     "other": "Other Services"
   },
   "ServiceDescriptions": {
-    "establishment": "From market research and entry strategy to incorporation, licensing, recruitment and back-office setup. Our team, well versed in local regulations and business practices, supports you from strategy through execution.",
-    "ma": "From target search, due diligence and valuation to contract work and PMI design. With a team that understands both your Japanese headquarters and the Vietnamese market, we accelerate decision-making and execution.",
-    "accounting": "From bookkeeping, monthly/annual closing and tax filing to audit support and consolidated reporting for Japan. One team bridges Vietnamese and Japanese accounting standards.",
-    "legalLabor": "From contract review and labor law compliance to work rules and labor dispute resolution. Specialists with deep knowledge of local regulations help you manage risk and run your business smoothly.",
-    "license": "From Investment and Enterprise Registration Certificates to sector-specific licenses and work permits. We handle complex application procedures on your behalf so you can start business smoothly.",
-    "other": "Translation and interpretation, real estate consulting, credit investigations, secretarial services and more. We respond to a wide range of needs related to doing business in Vietnam."
+    "establishment": "From market research and market entry strategy to company incorporation, licensing, recruitment and back-office setup, our team combines in-depth knowledge of local regulations and business practices to support your business at every stage, from planning to implementation.",
+    "ma": "From target identification, due diligence and valuation to transaction execution and post-merger integration (PMI) planning, we provide comprehensive M&A support. With a deep understanding of both international business perspectives and the Vietnamese market, our team facilitates informed decision-making and effective transaction execution.",
+    "accounting": "From bookkeeping and monthly and annual closing to tax filing, audit support and consolidated reporting for overseas headquarters, our team provides seamless accounting support, bridging Vietnamese and international accounting standards.",
+    "legalLabor": "From contract review and labor law compliance to the development of internal labor regulations and labor dispute resolution, our team’s in-depth knowledge of local regulations helps you manage risks and ensure smooth business operations.",
+    "license": "From Investment Registration Certificates and Enterprise Registration Certificates to industry-specific licenses and work permits, we handle complex application procedures on your behalf to ensure a smooth business launch in Vietnam.",
+    "other": "From translation and interpretation to real estate consulting, credit investigations and secretarial services, we provide a wide range of support to meet the diverse needs of businesses operating in Vietnam."
   },
   "Header": {
     "home": "Home",
@@ -48,24 +48,23 @@
     "menu": "Menu"
   },
   "Footer": {
-    "tagline": "A full-service consulting firm supporting Japanese companies doing business in Vietnam",
-    "companyInfo": "Company Overview",
+    "tagline": "A full-service consulting firm providing professional support to international businesses operating in Vietnam.",
+    "companyInfo": "About Us",
     "members": "Our Team",
     "faq": "FAQ",
-    "news": "News / Columns",
     "careers": "Careers",
     "articles": "Articles",
     "facebookName": "Kurosawa Consulting Vietnam",
     "sitemap": "Sitemap"
   },
   "Hero": {
-    "lead1": "From market entry, company setup, M&A and employer-of-record services to resolving concerns after you launch,",
-    "lead2": "we provide comprehensive support for your Vietnam business across accounting, tax, legal and labor matters.",
+    "lead1": "From market entry and company establishment to M&A advisory, employer-of-record services and post-launch support, we provide comprehensive solutions at every stage of your business journey in Vietnam.",
+    "lead2": "We provide comprehensive support for your business in Vietnam, covering accounting, tax, legal and labor matters.",
     "ctaConsult": "Book a Free Consultation",
     "ctaServices": "Our Services"
   },
   "News": {
-    "heading": "News",
+    "heading": "Notices",
     "defaultCategory": "Notice",
     "untitled": "Untitled"
   },
@@ -75,9 +74,9 @@
       "establishment": ["One-stop support for", "setting up a subsidiary,", "representative office or branch"],
       "ma": ["Cross-border M&A,", "from strategy to PMI,", "end to end"],
       "accounting": ["Vietnamese accounting & tax,", "handled accurately", "and smoothly to local standards"],
-      "legalLabor": ["Legal and labor matters", "in Vietnam, fully supported", "by our team of specialists"],
-      "license": ["Obtain the licenses", "and permits your business needs,", "quickly"],
-      "other": ["A support system", "that flexibly meets", "diverse needs"]
+      "legalLabor": ["Comprehensive Legal and Labor", "Support in Vietnam, Delivered by", "Our Team of Specialists"],
+      "license": ["Obtain the Licenses and Permits", "Your Business Needs,", "quickly"],
+      "other": ["A Flexible Support System", "Tailored to Your Diverse", "Business Needs"]
     },
     "viewMore": "View more",
     "showAll": "View all services",
@@ -132,10 +131,10 @@
     "submit": "Send",
     "submitting": "Sending...",
     "download": "Download company profile",
-    "downloadAlert": "Dear {name},\n\nYour company profile download will begin shortly.\n\nThank you — we have recorded the information you entered.",
+    "downloadAlert": "Dear {name},\n\nYour company profile download will begin shortly.\n\nThank you — the information you provided has been successfully recorded.",
     "privacyNote": "The information you provide will be used solely to respond to your inquiry and to send you materials.",
     "requiredNote": "* Please fill in all required fields (Name, Company, Email, Inquiry details).",
-    "success": "Thank you for your inquiry. A member of our team will get back to you shortly.",
+    "success": "Thank you for your inquiry. We will get back to you shortly.",
     "networkError": "A network error occurred. Please try again later.",
     "genericError": "Failed to send. Please try again."
   },
@@ -144,11 +143,11 @@
     "items": [
       {
         "question": "Is the initial consultation free?",
-        "answer": "Yes, it is free of charge. We believe our role as consultants is to be a partner who works alongside you on your concerns and challenges. Our added value lies in the solutions we propose once we have explored your concerns in depth and identified the underlying issues. We help you identify those issues at no cost, so please feel free to contact us."
+        "answer": "Yes, it is free of charge. We believe that our role as consultants goes beyond simply providing advice. We strive to be a trusted partner, working closely with you to understand and address your business challenges. Our true value lies in identifying the underlying issues and developing practical solutions tailored to your needs. We offer this initial consultation at no cost, so please do not hesitate to get in touch with us."
       },
       {
-        "question": "We are a small or medium-sized company. Can we still consult with you?",
-        "answer": "Absolutely. Around 80% of our members have built their professional experience at major consulting firms known as the Big Four, yet our fees are roughly 50–70% of what those large firms charge. Thanks to our reputation for \"Big Four quality at reasonable prices,\" about 80% of our clients are small and medium-sized businesses or individuals."
+        "question": "We are a small business, can we still receive your support?",
+        "answer": "Absolutely. Approximately 80% of our team members have gained professional experience at leading consulting and accounting firms known as the Big Four. However, our fees are typically only around 50–70% of those charged by large firms. Recognized for delivering Big Four-quality services at competitive rates, we serve a diverse client base, with approximately 80% of our clients being small and medium-sized businesses or individual clients."
       },
       {
         "question": "Which industries do you support?",
@@ -156,7 +155,7 @@
       },
       {
         "question": "How much does it cost?",
-        "answer": "Costs vary depending on the scope, duration and scale of the project. We will first listen to your needs and then propose the best plan along with a quotation. We are committed to transparent pricing."
+        "answer": "Our fees depend on the scope, duration and scale of each engagement. We take the time to understand your specific needs before recommending a suitable service plan and providing a tailored quotation. We are committed to maintaining transparency in our pricing, ensuring you have a clear understanding of all costs involved."
       },
       {
         "question": "Can you provide support remotely?",
@@ -164,7 +163,7 @@
       },
       {
         "question": "Is confidentiality guaranteed?",
-        "answer": "Of course. We can also prepare a non-disclosure agreement (NDA) if needed, so you can rest assured."
+        "answer": "Of course. If required, we would be happy to arrange a Non-Disclosure Agreement (NDA) to ensure the confidentiality of your information and provide you with complete peace of mind."
       }
     ],
     "ctaTitle": "Have any other questions?",
@@ -173,31 +172,31 @@
   },
   "About": {
     "metaTitle": "About Us",
-    "metaDescription": "Company overview of Kurosawa Consulting Vietnam (KCV). As the Vietnamese subsidiary of the Kurosawa Group, we provide comprehensive support for Japanese companies' business in Vietnam from our offices in Ho Chi Minh City and Hanoi.",
+    "metaDescription": "Discover Kurosawa Consulting Vietnam (KCV). As the Vietnamese subsidiary of the Kurosawa Group, we provide comprehensive business support to companies operating in Vietnam through our offices in Ho Chi Minh City and Hanoi.",
     "title": "About Us",
-    "lead": "We support the growth of your business in Vietnam as a partner who works alongside you."
+    "lead": "We support your business growth in Vietnam as a trusted partner, working alongside you every step of the way."
   },
   "Strengths": {
     "heading": "Our Strengths",
     "items": [
       {
-        "title": "Big Four quality at reasonable prices",
-        "body": "Most of our staff gained their expertise at the major consulting firms known as the Big Four. We maintain Big Four–level quality while offering services at reasonable fees."
+        "title": "Big4 quality at reasonable prices",
+        "body": "Most of our team members have developed their professional expertise at leading consulting firms in the Big4. We are committed to delivering Big4-level service quality while maintaining competitive and reasonable fees."
       },
       {
-        "title": "Support with no language barrier",
-        "body": "Three Japanese staff are based in Vietnam, and more than five Vietnamese accountants and specialists hold Japanese proficiency of JLPT N2 or higher, so our clients never feel a language barrier."
+        "title": "Seamless Communication Without Language Barriers",
+        "body": "We provide comprehensive multilingual support in English, Japanese and Chinese, ensuring smooth communication and seamless collaboration with our clients. Our dedicated team includes Japanese- and Chinese-speaking professionals, as well as Vietnamese accountants and specialists with Japanese proficiency at JLPT N2 level or above."
       },
       {
-        "title": "Proven negotiation with Vietnamese authorities and one-stop support",
-        "body": "With accountants and lawyers in-house, we can provide one-stop support. Our team also includes lawyers with experience working at Vietnamese authorities, giving you reliable negotiating strength with government agencies."
+        "title": "Extensive Experience Working with Vietnamese Authorities and Comprehensive One-Stop Support",
+        "body": "With in-house accountants and legal professionals, we provide integrated, one-stop support across a wide range of business needs. Our team also includes lawyers with experience working within Vietnamese government agencies, bringing valuable regulatory insight and practical expertise to our dealings with the authorities on your behalf."
       }
     ]
   },
   "CompanyInfo": {
     "heading": "Company Overview",
     "parentLabel": "Parent company (Japan)",
-    "parentName": "Kurosawa Group",
+    "parentName": "Kurosawa Joint Office Group",
     "parentNote": "(A professional services group centered on judicial scriveners, with 55 years of history in Tokyo)",
     "localLabel": "Local entity",
     "localNote": "",
@@ -230,7 +229,7 @@
         "bullets": [
           "Certified Public Accountant and Certified Tax Accountant (Japan).",
           "From 1996, engaged in audit and IPO services at a Western audit firm.",
-          "From 2001, engaged in strategic finance and management consulting at a Japanese consulting firm and a U.S. company.",
+          "Since 2001, engaged in strategic finance and management consulting at a Japanese consulting firm and a U.S.-based company.",
           "In 2004, founded Koei Kurosawa Tax Accountant Office, providing tax and accounting services to Japanese companies and non-residents; currently President of the Kurosawa Group."
         ]
       },
@@ -238,17 +237,17 @@
         "name": "Nguyen Ngoc Kim Ngan",
         "sub": "",
         "bullets": [
-          "Bachelor's degree in Japanese; holds JLPT N2.",
-          "Over 10 years of corporate consulting experience in tax, accounting and legal matters; formerly with a Big Four accounting firm.",
-          "Extensive experience working directly with Japanese companies, including work experience in Japan; has supported Japanese and FDI companies across a wide range of fields."
+          "Holds a bachelor's degree in Japanese and JLPT N2 certification.",
+          "Over 10 years of experience in corporate consulting, specializing in tax, accounting and legal matters, with prior experience at a Big4 accounting firm.",
+          "Extensive experience working with Japanese companies, including professional experience in Japan, and providing consulting services to Japanese and foreign-invested companies across a wide range of industries."
         ]
       },
       "honda": {
         "name": "Yuya Honda",
         "sub": "",
         "bullets": [
-          "Certified Skilled Worker of Financial Planning, Grade 1 (FP Grade 1).",
-          "After university, joined The Bank of Fukuoka, working on inheritance and business succession support, M&A and structured finance; twice received the President's Award.",
+          "Certified Financial Planning Expert, Grade 1 (FP Grade 1).",
+          "After graduating from university, joined The Bank of Fukuoka, where responsibilities included inheritance and business succession advisory, M&A, and structured finance. Received the President's Award twice.",
           "Later, as an M&A advisor at a major M&A brokerage firm, brokered various deals including in the building maintenance industry.",
           "Currently handles cross-border M&A and tax and accounting consulting at Kurosawa Consulting Vietnam."
         ]
@@ -281,7 +280,7 @@
         "bullets": [
           "Vietnamese Certified Public Accountant; holds JLPT N2.",
           "Eight years of experience at a major accounting consulting firm, covering accounting and tax support for trading, manufacturing and service companies, VAT refunds, transfer pricing and more.",
-          "Long experience in preparing and reviewing financial statements, and extensive experience in financial due diligence for Japanese companies."
+          "Extensive experience in preparing and reviewing financial statements, as well as conducting financial due diligence for Japanese companies."
         ]
       },
       "hiep": {
@@ -300,7 +299,7 @@
         "bullets": [
           "Lawyer (Bachelor of Law, Ho Chi Minh City University of Law), licensed to practice; Bachelor of Finance, University of Economics Ho Chi Minh City.",
           "Over 10 years of practical experience supporting international clients on a wide range of matters, including entry into the Vietnamese market, company establishment, M&A, business restructuring and offshore loan procedures.",
-          "Drawing on specialist knowledge and extensive practical experience, consistently delivers high-quality, reliable services and is highly regarded by clients."
+          "Combines specialized expertise with extensive practical experience to consistently deliver high-quality, reliable services, earning the trust and recognition of clients."
         ]
       }
     }
@@ -313,7 +312,7 @@
   },
   "ArticleDetail": {
     "notFound": "Article not found",
-    "breadcrumb": "Breadcrumb",
+    "breadcrumb": "Breadcrumb Navigation",
     "home": "Home",
     "updated": "Updated: {date}",
     "readingTime": "{minutes} min read",
@@ -327,22 +326,22 @@
   },
   "Careers": {
     "metaTitle": "Careers",
-    "metaDescription": "Careers at Kurosawa Consulting Vietnam (KCV), a consulting firm supporting Japanese companies in Vietnam.",
+    "metaDescription": "Career Opportunities at Kurosawa Consulting Vietnam (KCV), a trusted consulting firm supporting businesses operating in Vietnam.",
     "title": "Careers",
     "none": "There are currently no open positions."
   },
   "ServicesPage": {
-    "metaDescription": "Comprehensive support for your business in Vietnam, including business establishment, M&A advisory, accounting and tax consulting, legal and labor advisory, and license applications.",
+    "metaDescription": "Comprehensive business support in Vietnam, covering company establishment, M&A advisory, accounting and tax consulting, legal and labor advisory, and licensing services.",
     "lead1": "Everything you need to grow your business in Vietnam,",
-    "lead2": "delivered as a one-stop service",
+    "lead2": "all in one place.",
     "details": "Learn more",
     "features": {
       "establishment": ["Market research & entry strategy", "Subsidiary / representative office setup", "Licensing support", "Back-office setup"],
-      "ma": ["Target company search", "Due diligence", "Valuation", "PMI design & execution"],
-      "accounting": ["Bookkeeping services", "Monthly & annual closing", "Tax filing & tax inspection support", "Consolidated reporting for Japan"],
-      "legalLabor": ["Contract drafting & review", "Work rules & internal regulations", "Labor law advice", "Labor dispute support"],
-      "license": ["Investment Registration Certificate (IRC)", "Enterprise Registration Certificate (ERC)", "Sector-specific licenses", "Work permit applications"],
-      "other": ["Translation & interpretation", "Real estate consulting", "Credit & corporate investigations", "Secretarial services"]
+      "ma": ["Target company search", "Due diligence", "Valuation", "PMI planning and execution"],
+      "accounting": ["Bookkeeping services", "Monthly & annual closing", "Tax filing & tax inspection support", "Consolidated reporting for overseas headquarters"],
+      "legalLabor": ["Contract drafting & review", "Drafting of Work Rules & Internal Regulations", "Labor Law Advisory Services", "Labor Dispute Resolution Support"],
+      "license": ["Investment Registration Certificate (IRC)", "Enterprise Registration Certificate (ERC)", "Industry-Specific Licensing", "Work Permit Applications"],
+      "other": ["Translation & Interpretation", "Real Estate Consulting", "Credit & corporate investigations", "Secretarial services"]
     }
   },
   "ServiceDetail": {
@@ -362,40 +361,40 @@
       "ctaTopic": "entering Vietnam",
       "overview": {
         "paragraphs": [
-          "Kurosawa Consulting Vietnam provides comprehensive support for Japanese companies entering Vietnam. From market research to incorporation, licensing, recruitment and post-launch operational support, we offer a one-stop service.",
-          "Our team of specialists, well versed in Vietnam's regulations and business practices, proposes the entry structure best suited to your business plan and ensures a smooth setup. With our extensive local track record and attentive support in Japanese, even first-time entrants can rely on us with confidence."
+          "Kurosawa Consulting Vietnam provides comprehensive support for international companies entering the Vietnamese market. From market research and company establishment to licensing, recruitment and ongoing operational support, we deliver integrated solutions through a one-stop service.",
+          "Our team of specialists combines in-depth knowledge of Vietnam's regulations and business practices to recommend the most suitable market entry structure for your business objectives and ensure a smooth establishment process. With extensive local experience and multilingual support, we provide reliable guidance and comprehensive assistance to foreign businesses, including those entering Vietnam for the first time."
         ]
       },
       "flow": {
         "title": "Establishment Process",
-        "intro": "Company establishment in Vietnam proceeds in the following steps, with our specialists supporting you at every phase.",
+        "intro": "The company establishment process in Vietnam consists of the following steps, with our specialists providing support at every stage.",
         "steps": [
           {
             "title": "Preliminary research & strategy",
-            "description": "From market research to choosing an entry structure",
+            "description": "From Market Research to Selecting the Appropriate Market Entry Structure",
             "duration": "Approx. 1–2 months",
-            "details": ["Vietnam market research & analysis", "Competitor & industry trend research", "Comparison of entry structures (subsidiary / representative office / branch)", "Business plan development support"]
+            "details": ["Vietnam market research & analysis", "Competitor Analysis & Industry Trend Research", "Comparison of entry structures (subsidiary / representative office / branch)", "Business plan development support"]
           },
           {
             "title": "Incorporation procedures",
             "description": "From investment registration to enterprise registration",
             "duration": "Approx. 2–3 months",
-            "details": ["Obtaining the Investment Registration Certificate (IRC)", "Obtaining the Enterprise Registration Certificate (ERC)", "Drafting the charter & internal regulations", "Opening bank accounts"]
+            "details": ["Obtaining the Investment Registration Certificate (IRC)", "Obtaining the Enterprise Registration Certificate (ERC)", "Prepare the charter & internal regulations", "Opening bank accounts"]
           },
           {
-            "title": "Permits & licenses",
-            "description": "Obtaining sector-specific permits",
+            "title": "Obtaining Permits & Licenses",
+            "description": "Obtaining Industry-Specific Licenses and Permits",
             "duration": "Approx. 1–3 months",
-            "details": ["Applying for sector-specific licenses", "Obtaining import/export licenses", "Obtaining environmental permits", "Other required permits"]
+            "details": ["Applying for Industry-Specific Licenses", "Obtaining import/export licenses", "Obtaining environmental permits", "Other required permits"]
           },
           {
             "title": "Office setup & recruitment",
-            "description": "Opening the office and hiring initial staff",
+            "description": "Office Establishment & Initial Staff Recruitment",
             "duration": "Approx. 1–2 months",
             "details": ["Office selection & lease", "Fit-out & equipment arrangements", "Recruitment support", "Obtaining work permits"]
           },
           {
-            "title": "Launch & operational support",
+            "title": "Business Launch & Operational Support",
             "description": "Supporting a smooth business launch",
             "duration": "Ongoing",
             "details": ["Initial accounting & tax setup", "Payroll & social insurance procedures", "Handling various filings", "Ongoing operational support"]
@@ -406,71 +405,71 @@
         "intro": "We provide all the support you need to enter Vietnam.",
         "items": [
           {
-            "title": "Market research & entry strategy",
-            "description": "We develop a deep understanding of the Vietnamese market and formulate the optimal entry strategy.",
-            "features": ["Market size & growth analysis", "Competitive landscape research", "Target customer identification", "Comparison of entry structures"]
+            "title": "Market Research & Market Entry Strategy Advisory",
+            "description": "We conduct in-depth research into the Vietnamese market and develop tailored market entry strategies aligned with your business objectives.",
+            "features": ["Market size & growth analysis", "Competitive landscape research", "Target customer identification", "Compare investment structure"]
           },
           {
-            "title": "Incorporation & registration",
+            "title": "Company Establishment & Registration",
             "description": "One-stop support for complex incorporation procedures.",
-            "features": ["Obtaining the IRC", "Obtaining the ERC", "Charter & internal regulations", "Handling various filings"]
+            "features": ["Obtaining the IRC", "Obtaining the ERC", "Prepare the charter & internal regulations", "Regulatory filings & notifications support"]
           },
           {
             "title": "Permits & licenses",
-            "description": "We obtain the permits required for your industry on your behalf.",
-            "features": ["Sector-specific license applications", "Obtaining work permits", "Import/export licenses", "Environmental & safety permits"]
+            "description": "We support your business in obtaining all industry-specific licenses and permits required",
+            "features": ["Obtaining various licenses and permits", "Obtaining work permits", "Import/export licenses", "Environmental & safety permits"]
           },
           {
-            "title": "Recruitment & labor",
+            "title": "Recruitment & labor management",
             "description": "Support from hiring talented people to labor management.",
-            "features": ["Recruitment & placement support", "Drafting work rules", "Payroll & social insurance", "Labor dispute support"]
+            "features": ["Recruitment & Staffing Support", "Prepare internal labor regulations", "Payroll & social insurance", "Labor dispute resolution support"]
           }
         ]
       },
       "budget": {
-        "intro": "Reference fees for business establishment in Vietnam. Actual fees vary depending on the nature and scale of your business.",
+        "intro": "Estimated costs for establishing a business presence in Vietnam. Actual costs may vary depending on the nature and scale of your business operations.",
         "plans": [
           {
             "title": "Subsidiary establishment",
             "price": "From USD 3,000",
-            "description": "Includes obtaining the IRC and ERC, drafting the charter, etc.",
-            "items": ["IRC/ERC procedures", "Charter & internal regulations", "Bank account opening support", "Handling various filings"]
+            "description": "Includes obtaining the IRC and ERC, preparing the company charter, etc.",
+            "items": ["IRC/ERC procedures", "Prepare charter & internal regulations", "Bank account opening support", "Regulatory filings & notifications support"]
           },
           {
             "title": "Representative office establishment",
             "price": "From USD 2,000",
             "description": "Includes obtaining the representative office license",
-            "items": ["License application", "Preparation of required documents", "Bank account opening support", "Handling various filings"]
+            "items": ["License application", "Preparation of required documents", "Bank account opening support", "Regulatory filings & notifications support"]
           },
           {
             "title": "Branch establishment",
             "price": "From USD 2,500",
             "description": "Includes obtaining the branch license",
-            "items": ["Branch license application", "Preparation of required documents", "Bank account opening support", "Handling various filings"]
+            "items": ["Branch license application", "Preparation of required documents", "Bank account opening support", "Regulatory filings & notifications support"]
           }
         ],
-        "note": "* The above are reference prices. Please contact us for a detailed quotation."
+        "note": "* The prices listed above are for reference purposes only. Please contact us for a detailed quotation."
       },
       "faq": [
         {
           "question": "How long does it take to establish a company in Vietnam?",
-          "answer": "It depends on the industry and entry structure, but establishing a typical subsidiary takes about 3–6 months: roughly 2–3 months to obtain the Investment Registration Certificate (IRC) and Enterprise Registration Certificate (ERC), followed by about 1–3 months for licenses and permits."
+          "answer": "It depends on the industry and investment structure, but establishing a typical local subsidiary usually takes about 3–6 months: roughly 2–3 months to obtain the Investment Registration Certificate (IRC) and Enterprise Registration Certificate (ERC), followed by about 1–3 months for licenses and permit applications."
         },
         {
-          "question": "What is the difference between a subsidiary and a representative office?",
+          "question": "What is the difference between a local subsidiary and a representative office?",
           "answer": "A subsidiary is an independent legal entity that can conduct sales activities and record revenue. A representative office, by contrast, is limited to market research and liaison activities and cannot conduct sales. We will propose the most suitable structure for your objectives."
         },
         {
           "question": "Can a company be 100% foreign-owned?",
-          "answer": "Yes, 100% foreign ownership is possible in many industries. However, some industries (such as real estate and advertising) have foreign ownership restrictions and may require a joint venture with a Vietnamese company. Please check the requirements for your industry."
+          "answer": "Yes, 100% foreign ownership is permitted in many business sectors in Vietnam. However, certain industries, such as real estate and advertising, may be subject to foreign ownership restrictions or specific market access conditions, potentially requiring a joint venture with a Vietnamese partner. We recommend reviewing the applicable requirements for your specific industry before proceeding."
         },
         {
           "question": "What is the minimum capital requirement?",
-          "answer": "Vietnam generally has no minimum capital requirement, although some industries (such as banking and insurance) do. In practice, it is important to set capital appropriate to your business plan."
+          "answer": "Vietnam generally does not impose a minimum capital requirement for most business sectors, although certain industries, such as banking and insurance, are subject to specific capital requirements. In practice, the registered capital should be appropriate to your business plan and the scale of your intended operations."
         },
         {
-          "question": "Is support available in Japanese?",
-          "answer": "Yes. We have Japanese staff and Vietnamese staff fluent in Japanese, so you can work with us comfortably in Japanese."
+          "question": "What languages do you provide support in?",
+          "answer": "Our team provides professional support in English, ensuring clear and effective communication throughout your engagement with us. We also have dedicated Chinese- and Japanese-speaking professionals to accommodate your language preferences and facilitate seamless collaboration across borders."
         }
       ]
     },
@@ -478,18 +477,18 @@
       "heroTitleLines": ["M&A Advisory"],
       "ctaTopic": "M&A",
       "overview": {
-        "paragraphs": ["Kurosawa Consulting Vietnam is an elite cross-border M&A team connecting Japan and Vietnam, made up of:"],
+        "paragraphs": ["Kurosawa Consulting Vietnam brings together a team of cross-border M&A professionals with expertise connecting international investors and the Vietnamese market, comprising:"],
         "list": [
-          "Japanese CPAs with specialist accounting expertise in accounting and tax due diligence and PMI, gained at Big Four firms in Japan and Ho Chi Minh City",
-          "Vietnamese lawyers with broad networks among companies seeking investment from Japanese firms",
+          "Japanese CPAs with specialized expertise in accounting and tax due diligence and post-merger integration (PMI), developed through professional experience at Big4 firms in Japan and Ho Chi Minh City.",
+          "Vietnamese lawyers with extensive networks among local businesses seeking investment from overseas companies.",
           "Consultants who have closed multiple M&A deals at a listed M&A brokerage firm",
           "A manager with over five years of experience in Vietnamese–Japanese business interpretation"
         ],
-        "closing": "Our whole team works together to support your M&A in Vietnam."
+        "closing": "Our multidisciplinary team works collaboratively to provide comprehensive support throughout your M&A journey in Vietnam."
       },
       "flow": {
         "title": "M&A Process",
-        "intro": "The M&A process proceeds in the following steps, with our specialists supporting you at every phase.",
+        "intro": "The M&A process typically involves the following steps, with our specialists providing support at every stage.",
         "steps": [
           {
             "title": "Strategy & target search",
@@ -524,17 +523,17 @@
         ]
       },
       "support": {
-        "intro": "We provide all the support you need for M&A.",
+        "intro": "We provide comprehensive support throughout every stage of the M&A process.",
         "items": [
           {
             "title": "Target search",
-            "description": "We identify the best M&A targets for you.",
-            "features": ["Long list & short list creation", "Industry & market analysis", "Approaching target companies", "Matching support"]
+            "description": "We identify and select the most suitable M&A targets based on your business objectives.",
+            "features": ["Prepare Long list & Short list", "Industry & market analysis", "Approaching target companies", "Matching support"]
           },
           {
             "title": "Due diligence",
             "description": "A thorough investigation of the target's risks and value.",
-            "features": ["Financial & tax DD", "Legal DD", "Business DD", "Integrated report"]
+            "features": ["Financial & tax DD", "Legal DD", "Business DD", "Prepare DD report"]
           },
           {
             "title": "Valuation",
@@ -543,19 +542,19 @@
           },
           {
             "title": "PMI support",
-            "description": "We help make post-acquisition integration a success.",
-            "features": ["Consolidation reporting package support", "IFRS implementation support", "J-SOX implementation support", "Labor framework development"]
+            "description": "We support successful post-acquisition integration.",
+            "features": ["Consolidation reporting package preparation support", "IFRS implementation support", "J-SOX implementation support", "Labor framework development"]
           }
         ]
       },
       "budget": {
-        "intro": "Reference fees for M&A advisory. Actual fees vary depending on deal size and complexity.",
+        "intro": "Reference fees for M&A advisory services. Actual fees may vary depending on the transaction size and complexity",
         "plans": [
           {
             "title": "Target search & initial review",
             "price": "Free",
-            "description": "Includes searching for and selecting targets and initial analysis",
-            "items": ["Long list creation", "Short list creation", "Initial company analysis", "Approach support"]
+            "description": "Includes identifying and selecting potential target companies, followed by an initial assessment",
+            "items": ["Prepare Long list", "Prepare Short list", "Initial company analysis", "Approach support"]
           },
           {
             "title": "Due diligence",
@@ -565,33 +564,33 @@
           },
           {
             "title": "Full-scope advisory",
-            "price": "Success fee (please consult us)",
-            "description": "Advisory services covering the entire M&A process",
-            "items": ["Strategy through closing", "Valuation", "Negotiation support", "PMI support"]
+            "price": "Success Fee (Please Contact Us for Details)",
+            "description": "Advisory Services Throughout the Entire M&A Process",
+            "items": ["From Strategic Planning to Transaction Completion", "Valuation", "Negotiation support", "PMI support"]
           }
         ],
-        "note": "* The above are reference prices and vary with deal size and complexity. Please contact us for a detailed quotation."
+        "note": "* The prices listed above are for reference only and may vary depending on the size and complexity of the transaction. Please contact us for a detailed quotation."
       },
       "faq": [
         {
-          "question": "How long does an M&A of a Vietnamese company take?",
-          "answer": "It depends on the size and complexity of the deal, but generally takes about 6 months to 1 year. Due diligence and government approvals can take time."
+          "question": "How long does an M&A transaction involving a Vietnamese company typically take?",
+          "answer": "The timeline depends on the size and complexity of the transaction, but an M&A deal generally takes around 6 months to 1 year to complete. Due diligence and obtaining the necessary government approvals may require additional time."
         },
         {
-          "question": "Are there restrictions on foreign acquisitions of Vietnamese companies?",
-          "answer": "Yes, foreign ownership restrictions apply depending on the industry. Some industries, such as banking, media and real estate, have limits on foreign ownership ratios. Please check each case individually."
+          "question": "Are there any restrictions on foreign acquisitions of Vietnamese companies?",
+          "answer": "Yes. Foreign ownership restrictions may apply depending on the business sector. Certain industries, such as banking, media and real estate, are subject to foreign ownership limits or other specific conditions. The applicable restrictions should be reviewed on a case-by-case basis."
         },
         {
-          "question": "What does due diligence cover?",
-          "answer": "We investigate financial, tax, legal and business aspects, paying close attention to Vietnam-specific risks such as land use rights, labor law and tax risks."
+          "question": "What Areas Are Covered in a Due Diligence Review?",
+          "answer": "We review the target company's financial, tax, legal and business operations, with particular attention to Vietnam-specific risks, including land use rights, labor law compliance and tax exposures."
         },
         {
           "question": "Can you also support PMI after the M&A?",
-          "answer": "Yes, we also provide PMI (post-merger integration) support, continuing through organizational integration, system integration and realizing synergies."
+          "answer": "Yes. We also provide post-merger integration (PMI) support, covering organizational integration, system integration and synergy realization to help maximize the value of the transaction."
         },
         {
-          "question": "Is support available in Japanese?",
-          "answer": "Yes. A bilingual team able to work with both your Japanese headquarters and the Vietnamese side will handle your project."
+          "question": "What languages do you provide support in?",
+          "answer": "Our team provides professional support in English, ensuring clear and effective communication throughout your engagement with us. We also have dedicated Chinese- and Japanese-speaking professionals to accommodate your language preferences and facilitate seamless collaboration across borders."
         }
       ]
     },
@@ -600,8 +599,8 @@
       "ctaTopic": "accounting & tax",
       "overview": {
         "paragraphs": [
-          "Kurosawa Consulting Vietnam provides comprehensive accounting and tax support for the Vietnamese subsidiaries of Japanese companies. From bookkeeping to monthly and annual closing, tax filing and audit support, we offer a one-stop service.",
-          "Our staff, versed in both Vietnamese Accounting Standards (VAS) and Japanese GAAP, ensure proper processing under local standards and smooth reporting to your Japanese headquarters."
+          "Kurosawa Consulting Vietnam provides comprehensive accounting and tax support to the Vietnamese subsidiaries of international companies. From bookkeeping and monthly and annual closing to tax filing and audit support, we deliver integrated services to meet your business needs.",
+          "Our team has expertise in Vietnamese Accounting Standards (VAS) and International Financial Reporting Standards (IFRS), ensuring accurate accounting in compliance with local regulations and seamless financial reporting to your overseas headquarters."
         ]
       },
       "flow": {
@@ -609,7 +608,7 @@
         "intro": "Our accounting and tax services proceed as follows.",
         "steps": [
           {
-            "title": "Initial setup & migration",
+            "title": "Initial Setup & Data Migration",
             "description": "Accounting system setup and migration of existing data",
             "duration": "1–2 months",
             "details": ["Chart of accounts design", "Accounting system implementation", "Migration of existing data", "Building workflows"]
@@ -624,7 +623,7 @@
             "title": "Monthly closing & reporting",
             "description": "Monthly closing and management reports",
             "duration": "Monthly",
-            "details": ["Monthly closing", "Financial statements", "Reports for Japanese headquarters", "Management analysis materials"]
+            "details": ["Monthly closing", "Financial statements", "Reports to overseas headquarters", "Management analysis materials"]
           },
           {
             "title": "Annual closing & tax filing",
@@ -644,64 +643,64 @@
           {
             "title": "Closing & financial reporting",
             "description": "Monthly and annual closing and financial reporting.",
-            "features": ["Monthly closing", "Annual closing", "Financial statements", "Reports for Japanese headquarters"]
+            "features": ["Monthly closing", "Annual closing", "Financial statements", "Reports to overseas headquarters"]
           },
           {
             "title": "Tax filing",
-            "description": "We handle various tax filings on your behalf.",
+            "description": "Comprehensive support for various tax filing requirements.",
             "features": ["Corporate income tax filing", "VAT filing", "Personal income tax filing", "Tax inspection support"]
           },
           {
             "title": "Audit support",
-            "description": "We support you in dealing with external audits.",
+            "description": "Support in Liaising with Independent Auditors",
             "features": ["Preparing audit documents", "Coordinating with auditors", "Addressing audit findings", "Internal control support"]
           }
         ]
       },
       "budget": {
-        "intro": "Reference fees for accounting and tax consulting. Actual fees vary depending on transaction volume and scope of work.",
+        "intro": "Reference fees for accounting and tax consulting services. Actual fees may vary depending on transaction volume and the scope of work.",
         "plans": [
           {
             "title": "Bookkeeping (monthly)",
             "price": "From USD 300/month",
-            "description": "Monthly bookkeeping on your behalf",
+            "description": "Monthly Bookkeeping Services",
             "items": ["Journal entries & bookkeeping", "Organizing supporting documents", "Bank reconciliation", "Monthly trial balance"]
           },
           {
             "title": "Closing & tax filing (annual)",
             "price": "From USD 1,000/year",
-            "description": "Annual closing and tax filing on your behalf",
+            "description": "Annual Closing & Tax Filing Services",
             "items": ["Annual closing", "Corporate income tax filing", "Financial statements", "Audit support"]
           },
           {
-            "title": "Accounting advisory (monthly)",
+            "title": "Monthly Accounting Advisory Services",
             "price": "From USD 200/month",
-            "description": "Comprehensive service including bookkeeping, monthly closing and tax consultation",
-            "items": ["Bookkeeping", "Monthly closing & reports", "Tax consultation", "Reports for Japanese headquarters"]
+            "description": "Comprehensive Services Covering Bookkeeping, Monthly Closing & Tax Advisory",
+            "items": ["Bookkeeping", "Monthly closing & reports", "Tax consultation", "Reports to overseas headquarters"]
           }
         ],
-        "note": "* The above are reference prices and vary with transaction volume and scope of work. Please contact us for a detailed quotation."
+        "note": "* The prices listed above are for reference only and may vary depending on transaction volume and the scope of work. Please contact us for a detailed quotation."
       },
       "faq": [
         {
-          "question": "Are Vietnamese accounting standards different from Japan's?",
-          "answer": "Yes. Vietnam uses Vietnamese Accounting Standards (VAS), which differ in some respects from Japanese GAAP and IFRS. Our staff are well versed in both."
+          "question": "Are Vietnamese accounting standards different from international accounting standards?",
+          "answer": "Yes. Vietnam uses Vietnamese Accounting Standards (VAS), which differ in some respects from IFRS. Our staff are well versed in both."
         },
         {
-          "question": "Can you prepare consolidation reports for our Japanese headquarters?",
-          "answer": "Yes, we prepare the reporting packages needed for your headquarters' consolidated accounts, including reclassification to Japanese GAAP."
+          "question": "Can you prepare consolidation reports for our overseas headquarters?",
+          "answer": "Yes. We prepare reporting packages for your overseas headquarters' consolidation purposes, including the necessary reclassifications and adjustments in accordance with the applicable accounting standards, such as Japanese GAAP or IFRS."
         },
         {
-          "question": "Can we request bookkeeping only?",
-          "answer": "Yes, we accept bookkeeping-only engagements. You can choose just the services you need."
+          "question": "Can we request bookkeeping service only?",
+          "answer": "Yes. We offer bookkeeping-only services, allowing you to select only the services that meet your business needs."
         },
         {
           "question": "What is the corporate income tax rate in Vietnam?",
           "answer": "The standard corporate income tax rate in Vietnam is 20%. Where tax incentives apply, reduced rates such as 10% or 15% may be available."
         },
         {
-          "question": "Is support available in Japanese?",
-          "answer": "Yes. Staff fluent in Japanese will handle your account, and we can also prepare reports in Japanese."
+          "question": "What languages do you provide support in?",
+          "answer": "Our team provides professional support in English, ensuring clear and effective communication throughout your engagement with us. We also have dedicated Chinese- and Japanese-speaking professionals to accommodate your language preferences and facilitate seamless collaboration across borders."
         }
       ]
     },
@@ -710,17 +709,17 @@
       "ctaTopic": "legal & labor matters",
       "overview": {
         "paragraphs": [
-          "Kurosawa Consulting Vietnam provides comprehensive legal and labor support for the Vietnamese subsidiaries of Japanese companies — from drafting and reviewing contracts to developing work rules, labor law compliance and dispute resolution.",
-          "Specialists well versed in Vietnamese regulations help minimize risk and keep your business running smoothly."
+          "Kurosawa Consulting Vietnam provides comprehensive legal and labor support to the Vietnamese subsidiaries of international companies, covering everything from contract drafting and review to the development of internal labor regulations, labor law compliance and dispute resolution.",
+          "Our specialists, with in-depth knowledge of Vietnamese laws and regulations, help minimize legal risks and ensure smooth business operations."
         ]
       },
       "flow": {
         "title": "Our Process",
-        "intro": "We handle legal and labor matters through the following process.",
+        "intro": "We provide legal and labor support through the following steps.",
         "steps": [
           {
-            "title": "Interview & assessment",
-            "description": "Reviewing your current legal and labor situation",
+            "title": "Initial Consultation & Assessment of Current Conditions",
+            "description": "Review of Your Current Legal and Labor Status",
             "duration": "1–2 weeks",
             "details": ["Interviewing on current issues", "Reviewing existing contracts & regulations", "Risk assessment", "Proposing an approach"]
           },
@@ -740,7 +739,7 @@
             "title": "Implementation & monitoring",
             "description": "Ongoing support and monitoring",
             "duration": "Ongoing",
-            "details": ["Implementation support", "Support for explaining changes to employees", "Ongoing advice", "Responding to legal amendments"]
+            "details": ["Implementation support", "Support in communicating changes to employees", "Ongoing advisory", "Updates on changes in laws and regulations"]
           }
         ]
       },
@@ -748,89 +747,89 @@
         "items": [
           {
             "title": "Contract drafting & review",
-            "description": "We draft and review all kinds of contracts.",
+            "description": "We provide contract drafting and review services across a wide range of agreements.",
             "features": ["Sales contracts", "Service agreements", "Non-disclosure agreements", "Employment contracts"]
           },
           {
             "title": "Work rules & HR systems",
-            "description": "We help develop work rules and HR systems.",
+            "description": "We support the development of internal labor regulations and HR policies.",
             "features": ["Drafting & revising work rules", "Salary regulations", "Evaluation system design", "Employee benefit programs"]
           },
           {
             "title": "Labor law compliance",
-            "description": "We help you comply with Vietnamese labor law.",
+            "description": "We help ensure compliance with Vietnamese labor laws and regulations.",
             "features": ["Labor contract management", "Working hours management", "Social insurance", "Occupational safety & health"]
           },
           {
             "title": "Dispute resolution",
-            "description": "We help resolve labor disputes.",
-            "features": ["Dismissals & resignations", "Disciplinary actions", "Labor disputes", "Harassment cases"]
+            "description": "We provide support in resolving labor disputes.",
+            "features": ["Dismissals & resignations", "Disciplinary actions", "Labor disputes", "Workplace harassment"]
           }
         ]
       },
       "budget": {
-        "intro": "Reference fees for legal and labor advisory. Actual fees vary depending on the nature and complexity of the matter.",
+        "intro": "Reference fees for legal and labor advisory services. Actual fees may vary depending on the nature and complexity of each matter.",
         "plans": [
           {
             "title": "Contract drafting & review",
             "price": "From USD 300/contract",
-            "description": "Drafting and review of all kinds of contracts",
+            "description": "Drafting & Review of Various Types of Contracts",
             "items": ["Sales contracts", "Service agreements", "Employment contracts", "Non-disclosure agreements"]
           },
           {
-            "title": "Work rules drafting & revision",
+            "title": "Internal Labor Regulations Drafting & Revision",
             "price": "From USD 1,000",
-            "description": "Drafting and revising work rules and internal regulations",
-            "items": ["Drafting work rules", "Salary regulations", "Evaluation system design", "Other internal regulations"]
+            "description": "Drafting & Revision of Internal Labor Regulations and Company Policies",
+            "items": ["Drafting work rules", "Salary regulations", "Develop performance evaluation system", "Other internal regulations"]
           },
           {
             "title": "Legal & labor advisory (monthly)",
             "price": "From USD 200/month",
             "description": "Ongoing legal and labor consultation service",
-            "items": ["Legal consultation", "Labor consultation", "Contract review (up to 2 per month)", "Dispute support"]
+            "items": ["Legal consultation", "Labor consultation", "Contract review (up to 2 per month)", "Dispute resolution support"]
           }
         ],
-        "note": "* The above are reference prices and vary with the matter. Please contact us for a detailed quotation."
+        "note": "The prices listed above are for reference only and may vary depending on the nature and complexity of each matter. Please contact us for a detailed quotation."
       },
       "faq": [
         {
-          "question": "Is Vietnamese labor law very different from Japan's?",
-          "answer": "Yes, it differs in many respects, including types of labor contracts, probation periods, dismissal rules and social insurance. Our specialists provide advice based on Vietnamese labor law."
+          "question": "Are Vietnamese labor laws significantly different from those in other countries?",
+          "answer": "Yes. Vietnamese labor law differs from labor laws in other countries in several key areas, including types of employment contracts, probation periods, termination requirements and social insurance obligations. Our specialists provide advice based on Vietnamese labor laws and regulations to help your business ensure compliance."
         },
         {
-          "question": "Are contracts written in Japanese valid?",
-          "answer": "In Vietnam, it is recommended to prepare contracts in Vietnamese or attach a Vietnamese translation. In a dispute, the Vietnamese version may take precedence."
+          "question": "Are contracts written in foreign languages legally valid in Vietnam?",
+          "answer": "In Vietnam, contracts should generally be prepared in Vietnamese or accompanied by a Vietnamese translation. In the event of a dispute, the Vietnamese version may take precedence, depending on the applicable regulations and the parties' agreement."
         },
         {
           "question": "Do you also support work permits for foreign employees?",
           "answer": "Yes, we support work permit applications for foreign nationals. Please see our License Applications service for details."
         },
         {
-          "question": "If a labor dispute arises, can you respond immediately?",
+          "question": "Can you provide prompt support in the event of a labor dispute?",
           "answer": "Yes, we respond promptly to urgent labor issues. Please contact us by phone or email first."
         },
         {
           "question": "Do you offer retainer contracts?",
-          "answer": "Yes, we offer fixed monthly retainer contracts, recommended for companies that need ongoing legal and labor advice."
+          "answer": "Yes. We offer monthly retainer agreements to provide ongoing legal and labor advisory support, making them suitable for companies that require continuous access to professional advice."
         }
       ]
     },
     "license": {
-      "heroTitleLines": ["License Applications"],
+      "heroTitleLines": ["Various Licensing & Permit Applications"],
       "ctaTopic": "license applications",
       "overview": {
         "paragraphs": [
-          "Kurosawa Consulting Vietnam provides comprehensive support for obtaining the licenses and permits needed to do business in Vietnam — from the Investment Registration Certificate (IRC) and Enterprise Registration Certificate (ERC) to sector-specific licenses and work permits.",
-          "Specialists well versed in Vietnam's licensing system handle complex application procedures for you, enabling a smooth business launch."
+          "Kurosawa Consulting Vietnam provides comprehensive support in obtaining the licenses and permits required to establish and operate a business in Vietnam, from the Investment Registration Certificate (IRC) and Enterprise Registration Certificate (ERC) to industry-specific licenses and work permits.",
+          "With in-depth knowledge of Vietnam's licensing system, our specialists guide you through complex application procedures and help ensure a smooth business launch."
         ]
       },
       "flow": {
         "title": "Application Process",
-        "intro": "License applications proceed as follows.",
+        "intro": "The Licensing Process Follows the Steps Below.",
         "steps": [
           {
-            "title": "Requirements check & preparation",
-            "description": "Confirming the required licenses and requirements",
+            "title": "Requirements Confirmation & Preparation",
+            "description": "Identifying the Required Licenses and Applicable Requirements",
             "duration": "1–2 weeks",
             "details": ["Interview on business activities", "Identifying required licenses", "Confirming application requirements", "Preparing a document checklist"]
           },
@@ -841,14 +840,14 @@
             "details": ["Drafting application documents", "Translation & notarization", "Collecting required documents", "Final document check"]
           },
           {
-            "title": "Application & review",
-            "description": "Filing with the authorities and handling the review",
+            "title": "Government Authority Review & Processing",
+            "description": "Submission of Applications & Government Review",
             "duration": "2–8 weeks",
-            "details": ["Submitting documents", "Following up on review status", "Responding to requests for additional documents", "Negotiating with the authorities"]
+            "details": ["Submitting documents", "Follow-up on Application Review Status", "Responding to requests for additional documents", "Negotiating with the authorities"]
           },
           {
             "title": "License issuance",
-            "description": "License issuance and follow-up procedures",
+            "description": "License Issuance & Post-Issuance Procedures",
             "duration": "1–2 weeks",
             "details": ["Receiving the license", "Verifying its contents", "Related filings", "Managing renewal schedules"]
           }
@@ -858,70 +857,70 @@
         "items": [
           {
             "title": "Investment Registration Certificate (IRC)",
-            "description": "We obtain registration certificates for foreign investment projects.",
-            "features": ["New investment registration", "Amendments to registration", "Capital increase procedures", "Adding business lines"]
+            "description": "Obtaining IRC for Foreign-Invested Projects",
+            "features": ["New investment registration", "Amendments to registration", "Capital increase procedures", "Amend business line"]
           },
           {
             "title": "Enterprise Registration Certificate (ERC)",
-            "description": "We obtain the ERC required to establish a company.",
+            "description": "Obtaining ERC for Company Establishment",
             "features": ["New enterprise registration", "Changes to business activities", "Change of legal representative", "Change of address"]
           },
           {
-            "title": "Sector-specific licenses",
-            "description": "We obtain the permits required for your industry.",
+            "title": "Industry-Specific Licenses",
+            "description": "Support in obtaining the industry-specific licenses and permits required for your business operations.",
             "features": ["Manufacturing licenses", "Retail licenses", "Import/export licenses", "Food-related permits"]
           },
           {
             "title": "Work permits",
-            "description": "We obtain work permits for foreign employees.",
+            "description": "Support in obtaining work permits for foreign employees.",
             "features": ["Work permit applications", "Work permit renewals", "Visa procedures", "Temporary residence cards"]
           }
         ]
       },
       "budget": {
-        "intro": "Reference fees for license applications. Actual fees vary depending on the application.",
+        "intro": "Reference fees for licensing and permit application services. Actual fees may vary depending on the type and requirements of each application.",
         "plans": [
           {
-            "title": "IRC amendment",
+            "title": "Investment Registration Certificate (IRC) Amendment",
             "price": "From USD 800",
             "description": "Various IRC amendment procedures",
-            "items": ["Change of capital", "Adding business lines", "Change of address", "Other amendments"]
+            "items": ["Change of capital", "Amend business line", "Change of address", "Other amendments"]
           },
           {
             "title": "Work permit",
             "price": "From USD 1,000/person",
-            "description": "Obtaining work permits for foreign employees",
+            "description": "Obtaining work permits for foreign employees.",
             "items": ["New applications", "Renewals", "Document preparation support", "Visa procedures"]
           },
           {
-            "title": "Sector-specific licenses",
-            "price": "Upon consultation (varies greatly by type)",
-            "description": "Obtaining permits required for your industry",
+            "title": "Industry-Specific Licenses",
+            "price": "Upon Consultation (Fees Vary Depending on the License Type)",
+            "description": "Obtaining licenses and permits required for your business operations",
             "items": ["Manufacturing licenses", "Retail licenses", "Import/export licenses", "Other sector-specific permits"]
           }
         ],
-        "note": "* The above are reference prices and vary with the application. Please contact us for a detailed quotation."
+        "note": "* The prices listed above are for reference only and may vary depending on the type and complexity of the application. Please contact us for a detailed quotation."
       },
       "faq": [
         {
           "question": "How long does it take to obtain an Investment Registration Certificate (IRC)?",
-          "answer": "Usually about 2–4 weeks, though it varies by industry and investment size. Conditional business lines require additional review and may take longer."
+          "answer": "The process typically takes around 2–4 weeks, depending on the business sector and investment scale. Applications involving conditional business lines may require additional review and therefore take longer."
         },
         {
           "question": "Do required licenses differ by industry?",
-          "answer": "Yes, required licenses vary greatly by industry. Manufacturing, retail, food & beverage, IT and other sectors each require their own permits."
+          "answer": "Yes. The required licenses and permits vary significantly by business sector. Manufacturing, retail, and food and beverage each have specific licensing requirements."
         },
         {
           "question": "What are the requirements for a foreign national's work permit?",
-          "answer": "Generally, a university degree or higher and at least three years of relevant work experience, or professional qualifications, are required. The position must also be one that cannot be filled by a Vietnamese national."
+          "answer": "Generally, foreign employees must hold a university degree or higher and have at least three years of relevant work experience, or possess appropriate professional qualifications, depending on the position. In addition, the job position must meet the applicable requirements for employing foreign workers in Vietnam."
         },
         {
           "question": "Do you also support license renewals?",
           "answer": "Yes, we support renewals and amendments, including managing renewal deadlines."
         },
         {
-          "question": "Can we prepare documents in Japanese?",
-          "answer": "Applications to Vietnamese authorities must be prepared in Vietnamese. We handle translation and notarization for you."
+          "question": "Can we prepare documents in a foreign language?",
+          "answer": "Applications submitted to Vietnamese authorities must be prepared in Vietnamese. We provide support with the necessary translation and notarization procedures."
         }
       ]
     },
@@ -930,16 +929,16 @@
       "ctaTopic": "other services",
       "overview": {
         "paragraphs": [
-          "Beyond our core services, Kurosawa Consulting Vietnam offers a wide range of support related to doing business in Vietnam, including translation and interpretation, real estate, credit investigations and secretarial services, tailored flexibly to your needs.",
-          "Even if you are unsure whether something is within our scope, please feel free to ask. As your partner for doing business in Vietnam, we will help wherever we can."
+          "Beyond our core services, Kurosawa Consulting Vietnam offers a broad range of business support services to help companies operate in Vietnam. These include translation and interpretation, real estate support, credit investigations and secretarial services, all tailored to your specific needs.",
+          "Even if you are unsure whether a particular matter falls within our scope of services, please feel free to contact us. As your comprehensive business support partner in Vietnam, we will do our best to assist you."
         ]
       },
       "support": {
         "items": [
           {
             "title": "Translation & interpretation",
-            "description": "From translating business documents to interpreting at meetings.",
-            "features": ["Contracts & legal documents", "Technical documents", "Meeting & negotiation interpretation", "Simultaneous & consecutive interpretation"]
+            "description": "From Business Document Translation to Meeting Interpretation",
+            "features": ["Contracts & legal documents", "Technical documents", "Meeting & business negotiation interpretation", "Simultaneous & consecutive interpretation"]
           },
           {
             "title": "Real estate consulting",
@@ -947,13 +946,13 @@
             "features": ["Office search", "Factory site selection", "Lease negotiation", "Fit-out arrangements"]
           },
           {
-            "title": "Credit & corporate investigations",
-            "description": "Credit and corporate investigations of business partners.",
+            "title": "Credit & Corporate Investigations",
+            "description": "We conduct credit and corporate investigations to help you assess potential business partners.",
             "features": ["Corporate credit checks", "Financial condition checks", "Management background checks", "Due diligence support"]
           },
           {
             "title": "Secretarial services",
-            "description": "We handle various local tasks on your behalf.",
+            "description": "We provide support with a wide range of administrative tasks and local business matters",
             "features": ["Phone & email handling", "Schedule management", "Visitor reception", "Arrangements & bookings"]
           },
           {
@@ -962,14 +961,14 @@
             "features": ["Market size research", "Competitor analysis", "Consumer research", "Industry trend reports"]
           },
           {
-            "title": "Other support",
-            "description": "Other support related to doing business in Vietnam.",
+            "title": "Other Support",
+            "description": "Other business support services in Vietnam",
             "features": ["Business matching", "Trade show support", "Liaison with government agencies", "Custom services"]
           }
         ]
       },
       "budget": {
-        "intro": "Reference fees for other services. Actual fees vary depending on the service.",
+        "intro": "Reference fees for other support services. Actual fees may vary depending on the type and scope of each service.",
         "plans": [
           {
             "title": "Translation",
@@ -990,28 +989,28 @@
             "items": ["Market research", "Competitor analysis", "Corporate credit checks", "Industry reports"]
           }
         ],
-        "note": "* The above are reference prices and vary with the service. Please contact us for a detailed quotation."
+        "note": "* The prices listed above are for reference only and may vary depending on the type and scope of the service. Please contact us for a detailed quotation."
       },
       "faq": [
         {
           "question": "What is the turnaround time for translation?",
-          "answer": "It depends on the volume and technical level of the documents, but general business documents usually take about 1–3 business days. Urgent requests are also possible, so please ask."
+          "answer": "The turnaround time depends on the volume and technical complexity of the documents. However, general business documents typically take around 1–3 business days. We can also accommodate urgent requests, so please feel free to contact us to discuss your requirements."
         },
         {
           "question": "Can we request office property introductions only?",
-          "answer": "Yes, we accept requests for property introductions only and will introduce properties that match your requirements."
+          "answer": "Yes. We also accept requests for property introductions only and can introduce properties that match your specific requirements."
         },
         {
           "question": "What information does a credit check provide?",
-          "answer": "We investigate and report on information tailored to your needs, such as basic company information, financial condition, management background and industry reputation."
+          "answer": "We conduct investigations and prepare reports tailored to your needs, covering areas such as basic corporate information, financial standing, management backgrounds and industry reputation."
         },
         {
           "question": "Can you handle short-term projects?",
-          "answer": "Yes, we also handle short-term projects and one-off requests. Please feel free to contact us."
+          "answer": "Yes. We also accommodate short-term projects and one-time requests. Please feel free to contact us with your requirements."
         },
         {
-          "question": "Can we ask about services not listed here?",
-          "answer": "Yes. If it relates to doing business in Vietnam, please ask us first. We will help wherever possible."
+          "question": "Can we inquire about services not listed here?",
+          "answer": "Yes. If your inquiry relates to doing business in Vietnam, please feel free to contact us. We will do our best to assist you, even with matters outside our listed services."
         }
       ]
     }

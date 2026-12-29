@@ -21,7 +21,6 @@ export default async function Footer() {
     { href: '/about#company-info', name: t('companyInfo') },
     { href: '/about#members', name: t('members') },
     { href: '/#faq', name: t('faq') },
-    { href: '/#news', name: t('news') },
     { href: '/careers', name: t('careers') },
     { href: '/articles', name: t('articles') },
   ];
@@ -134,12 +133,12 @@ export default async function Footer() {
                     https://www.kurosawa.gr.jp/
                   </a>
                   <a
-                    href="http://kurosawa-vn.com/"
+                    href="https://www.kurosawa-vn.net/"
                     className="hover:text-white transition-colors break-all font-light tracking-wide"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    http://kurosawa-vn.com/
+                    https://www.kurosawa-vn.net/
                   </a>
                 </div>
               </li>
